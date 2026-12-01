@@ -5,3 +5,5 @@ node_modules/
 results/**/*.lock
 probes/*/build/
 probes/size/src/padding.js
+wrangler.cloud.jsonc
+.cloud.env

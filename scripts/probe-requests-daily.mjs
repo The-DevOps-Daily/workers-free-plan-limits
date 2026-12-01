@@ -83,7 +83,7 @@ async function checkOthers() {
   ];
   for (const t of targets) {
     const r = await call({ ...cfg, base: t.base }, t.path, { lab: t.path.startsWith("/lab/") });
-    run.write("other_check", { name: t.name, outcome: outcome(r), http: { status: r.status, ray: r.ray, cf_error: r.cf_error, body_head: r.body_head } });
+    run.write("other_check", { name: t.name.replace(/[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev/gi, "<worker>.<subdomain>.workers.dev"), outcome: outcome(r), http: { status: r.status, ray: r.ray, cf_error: r.cf_error, body_head: r.body_head } });
     console.log("while limited:", t.name, outcome(r));
   }
 }

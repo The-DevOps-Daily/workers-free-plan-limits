@@ -11,6 +11,15 @@ import { ROOT } from "./lib.mjs";
 import { cfEnv, cfGet } from "./cf-api.mjs";
 
 const { account } = cfEnv();
+// Account-owned tokens verify on the account endpoint, user tokens on /user.
+let tokenStatus = null;
+for (const path of [`/accounts/${account}/tokens/verify`, "/user/tokens/verify"]) {
+  try {
+    tokenStatus = (await cfGet(path)).status;
+    break;
+  } catch {}
+}
+if (tokenStatus !== "active") throw new Error(`token is not active (${tokenStatus})`);
 const workers = (await cfGet(`/accounts/${account}/workers/scripts`)).map((s) => s.id);
 const d1 = (await cfGet(`/accounts/${account}/d1/database?per_page=100`)).map((d) => d.name);
 const kv = (await cfGet(`/accounts/${account}/storage/kv/namespaces?per_page=100`)).map((n) => n.title);

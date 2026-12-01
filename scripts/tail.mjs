@@ -39,7 +39,9 @@ child.stdout.on("data", (chunk) => {
     else if (ch === "{") depth++;
     else if (ch === "}" && --depth === 0) {
       try {
-        out.write(JSON.stringify({ received_at: new Date().toISOString(), event: JSON.parse(buf) }) + "\n");
+        // The workers.dev host names the account; keep it out of results.
+        const line = JSON.stringify({ received_at: new Date().toISOString(), event: JSON.parse(buf) }).replace(/[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev/gi, "<worker>.<subdomain>.workers.dev");
+        out.write(line + "\n");
         if (++n % 100 === 0) console.error(`${n} events`);
       } catch {}
       buf = "";
