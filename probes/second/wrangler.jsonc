@@ -1,0 +1,9 @@
+{
+  "name": "wfpl-second",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-15",
+  "workers_dev": true,
+  // "/" and "/index.html" are served from assets without running the Worker;
+  // every other path runs src/index.js.
+  "assets": { "directory": "./public" }
+}
