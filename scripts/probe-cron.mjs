@@ -6,7 +6,7 @@
 //   node scripts/probe-cron.mjs --counts 4,5 --deploy    # cloud
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { ROOT, args, openRun } from "./lib.mjs";
+import { ROOT, args, openRun, redactHost } from "./lib.mjs";
 import { requireCloudEnv, wrangler } from "./wrangler.mjs";
 
 const o = args({ counts: "4,5", "app-crons": 1, deploy: false });
@@ -15,6 +15,8 @@ if (o.deploy) {
   requireCloudEnv();
   await import("./lib.mjs").then((m) => m.config());
 }
+// Account ids and workers.dev hosts stay out of the results.
+const redact = (s) => redactHost(s).replace(/accounts\/[0-9a-f]{32}/g, "accounts/<account>");
 const run = openRun("cron", mode, o);
 const build = join(ROOT, "probes", "cron", "build");
 mkdirSync(build, { recursive: true });
@@ -27,7 +29,7 @@ for (const n of o.counts.split(",").map(Number)) {
   writeFileSync(cfgPath, JSON.stringify({ name, main: "../src/index.js", compatibility_date: "2026-11-15", workers_dev: true, triggers: { crons } }, null, 2));
   const r = o.deploy ? wrangler(["deploy", "-c", cfgPath]) : wrangler(["deploy", "--dry-run", "--outdir", join(build, "out"), "-c", cfgPath]);
   const out = r.stdout + r.stderr;
-  const rec = { probe_worker_crons: n, account_total: n + o["app-crons"], code: r.code, error_code: out.match(/\[code: (\d+)\]/)?.[1] ?? null, output_tail: out.slice(-1200) };
+  const rec = { probe_worker_crons: n, account_total: n + o["app-crons"], code: r.code, error_code: out.match(/\[code: (\d+)\]/)?.[1] ?? null, output_tail: redact(out.slice(-1200)) };
   run.write("deploy", rec);
   results.push({ probe_worker_crons: n, account_total: rec.account_total, code: r.code, error_code: rec.error_code });
   console.log(JSON.stringify(results.at(-1)));
