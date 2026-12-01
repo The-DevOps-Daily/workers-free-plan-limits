@@ -107,7 +107,10 @@ export function openRun(probe, mode, params) {
   };
 }
 
-const CF_ERROR = /error code: (\d{4})|Error (\d{4})|error-(\d{4})/i;
+// Plain-text clients get "error code: 1102"; browser-like clients get an HTML
+// page with <span class="cf-error-code">1102</span>.
+const CF_ERROR = /error code: (\d{4})|cf-error-code">(\d{4})<|Error (\d{4})/i;
+export const redactHost = (s) => s?.replace(/[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev/gi, "<worker>.<subdomain>.workers.dev") ?? s;
 
 // One HTTP call. Platform errors (1027, 1102, ...) come back as Cloudflare
 // pages, not as this Worker's JSON, so they are parsed from the body.
@@ -133,11 +136,12 @@ export async function call(cfg, path, { method = "GET", body, lab = true, api = 
       ms,
       ray: res.headers.get("cf-ray"),
       cf_error: m ? Number(m[1] ?? m[2] ?? m[3]) : null,
+      cf_title: json ? null : redactHost(text.match(/<title>([^<]*)<\/title>/)?.[1] ?? null),
       d1: res.headers.has("x-d1-rows-read")
         ? { queries: Number(res.headers.get("x-d1-queries")), rows_read: Number(res.headers.get("x-d1-rows-read")), rows_written: Number(res.headers.get("x-d1-rows-written")) }
         : null,
       json,
-      body_head: json ? null : text.slice(0, 300),
+      body_head: json ? null : redactHost(text.slice(0, 300)),
     };
   } catch (e) {
     return { status: 0, ms: Math.round(performance.now() - t0), ray: null, cf_error: null, d1: null, json: null, body_head: null, client_error: String(e?.cause?.code ?? e?.name ?? e) };

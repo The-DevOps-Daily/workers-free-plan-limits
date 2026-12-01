@@ -28,7 +28,7 @@ async function one(value, phase, i) {
   const key = `${phase}:${value}`;
   counts[key] ??= {};
   counts[key][out] = (counts[key][out] ?? 0) + 1;
-  run.write("request", { phase, value, i, pid: id, outcome: out, http: { status: r.status, ms: r.ms, ray: r.ray, cf_error: r.cf_error, body_head: r.body_head, client_error: r.client_error }, worker: r.json });
+  run.write("request", { phase, value, i, pid: id, outcome: out, http: { status: r.status, ms: r.ms, ray: r.ray, cf_error: r.cf_error, cf_title: r.cf_title, body_head: r.body_head, client_error: r.client_error }, worker: r.json });
   return out;
 }
 

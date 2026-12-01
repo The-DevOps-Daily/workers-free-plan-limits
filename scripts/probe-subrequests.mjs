@@ -46,7 +46,7 @@ for (const spec of o.plans.split(";")) {
       failed_at: r.json?.failedAt ?? null,
       error: r.json?.error ?? null,
       target_hits: before === null || after === null ? null : after - before,
-      http: { status: r.status, ms: r.ms, ray: r.ray, cf_error: r.cf_error, body_head: r.body_head },
+      http: { status: r.status, ms: r.ms, ray: r.ray, cf_error: r.cf_error, cf_title: r.cf_title, body_head: r.body_head },
     };
     run.write("request", rec);
     summary[spec] ??= [];

@@ -16,7 +16,7 @@ const run = openRun(`kv-${o.what}`, cfg.mode, o);
 async function lab(path, phase) {
   const id = pid(`kv-${o.what}`);
   const r = await call(cfg, path, { pid: id });
-  run.write("request", { phase, path, pid: id, outcome: outcome(r), completed: r.json?.completed ?? null, keys: r.json?.keys ?? null, error: r.json?.error ?? null, http: { status: r.status, ms: r.ms, ray: r.ray, cf_error: r.cf_error, body_head: r.body_head } });
+  run.write("request", { phase, path, pid: id, outcome: outcome(r), completed: r.json?.completed ?? null, keys: r.json?.keys ?? null, error: r.json?.error ?? null, http: { status: r.status, ms: r.ms, ray: r.ray, cf_error: r.cf_error, cf_title: r.cf_title, body_head: r.body_head } });
   return r;
 }
 

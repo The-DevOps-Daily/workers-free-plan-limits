@@ -22,7 +22,7 @@ async function lab(path, phase) {
   const r = await call(cfg, path, { pid: id });
   const w = r.json;
   const err = w?.error ?? null;
-  run.write("request", { phase, path, pid: id, outcome: outcome(r), d1: w?.d1 ?? null, error: err, http: { status: r.status, ms: r.ms, ray: r.ray, cf_error: r.cf_error, body_head: r.body_head }, worker: w });
+  run.write("request", { phase, path, pid: id, outcome: outcome(r), d1: w?.d1 ?? null, error: err, http: { status: r.status, ms: r.ms, ray: r.ray, cf_error: r.cf_error, cf_title: r.cf_title, body_head: r.body_head }, worker: w });
   return { r, w, err };
 }
 
@@ -39,7 +39,7 @@ async function appCheck(phase) {
   ]) {
     const r = await call(cfg, path, { lab: !opts.api, ...opts });
     checks[name] = { outcome: outcome(r), status: r.status, error: r.json?.error ?? null };
-    run.write("app_check", { phase, name, path, outcome: outcome(r), http: { status: r.status, ray: r.ray, cf_error: r.cf_error, body_head: r.body_head }, worker: r.json });
+    run.write("app_check", { phase, name, path, outcome: outcome(r), http: { status: r.status, ray: r.ray, cf_error: r.cf_error, cf_title: r.cf_title, body_head: r.body_head }, worker: r.json });
   }
   return checks;
 }

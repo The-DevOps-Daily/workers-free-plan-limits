@@ -19,7 +19,7 @@ while (errors < o["after-errors"]) {
   const r = await call(cfg, `/lab/d1/blob?count=${o.count}&bytes=${o.bytes}`, { pid: id, timeoutMs: 120_000 });
   calls++;
   const err = r.json?.error ?? null;
-  run.write("request", { pid: id, outcome: outcome(r), size_after: r.json?.sizeAfter ?? null, error: err, http: { status: r.status, ms: r.ms, ray: r.ray, cf_error: r.cf_error, body_head: r.body_head } });
+  run.write("request", { pid: id, outcome: outcome(r), size_after: r.json?.sizeAfter ?? null, error: err, http: { status: r.status, ms: r.ms, ray: r.ray, cf_error: r.cf_error, cf_title: r.cf_title, body_head: r.body_head } });
   if (r.status === 200 && !err) sizeAfter = r.json.sizeAfter;
   else {
     firstError ??= { size_before: sizeAfter, calls, outcome: outcome(r), error: err, body_head: r.body_head };
