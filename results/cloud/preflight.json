@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-12-01T11:38:14.805Z",
+  "account_sha256_12": "d52b161dbbda",
+  "ok": true,
+  "workers": [
+    "wfpl-second",
+    "wfpl-shelf"
+  ],
+  "d1": [
+    "wfpl-storage",
+    "wfpl-shelf"
+  ],
+  "kv": [
+    "wfpl-cache"
+  ],
+  "workers_dev_subdomain_set": true,
+  "foreign": []
+}

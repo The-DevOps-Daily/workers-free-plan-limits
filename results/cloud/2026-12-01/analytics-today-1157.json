@@ -1,0 +1,495 @@
+{
+  "window": {
+    "from": "2026-12-01T00:00:00Z",
+    "to": "2026-12-01T11:57:18Z"
+  },
+  "fetched_at": "2026-12-01T11:57:18.709Z",
+  "datasets": {
+    "workers": {
+      "rows": [
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "scriptName": "wfpl-shelf",
+            "status": "clientDisconnected"
+          },
+          "quantiles": {
+            "cpuTimeP50": 4967,
+            "cpuTimeP90": 4967,
+            "cpuTimeP99": 4967,
+            "cpuTimeP999": 4967
+          },
+          "sum": {
+            "cpuTimeUs": 4967,
+            "errors": 0,
+            "requests": 1,
+            "subrequests": 0
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "scriptName": "__unknown__",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 268,
+            "cpuTimeP90": 423,
+            "cpuTimeP99": 423,
+            "cpuTimeP999": 423
+          },
+          "sum": {
+            "cpuTimeUs": 1775,
+            "errors": 0,
+            "requests": 6,
+            "subrequests": 0
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "scriptName": "wfpl-shelf",
+            "status": "exceededResources"
+          },
+          "quantiles": {
+            "cpuTimeP50": 10000,
+            "cpuTimeP90": 32750,
+            "cpuTimeP99": 174470,
+            "cpuTimeP999": 174470
+          },
+          "sum": {
+            "cpuTimeUs": 297218,
+            "errors": 11,
+            "requests": 11,
+            "subrequests": 56
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T11:00:00Z",
+            "scriptName": "wfpl-shelf",
+            "status": "exceededResources"
+          },
+          "quantiles": {
+            "cpuTimeP50": 10000,
+            "cpuTimeP90": 15637,
+            "cpuTimeP99": 2066128,
+            "cpuTimeP999": 2300154
+          },
+          "sum": {
+            "cpuTimeUs": 23518237,
+            "errors": 225,
+            "requests": 225,
+            "subrequests": 0
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T09:00:00Z",
+            "scriptName": "wfpl-shelf",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 7539,
+            "cpuTimeP90": 89235,
+            "cpuTimeP99": 738273,
+            "cpuTimeP999": 1063518
+          },
+          "sum": {
+            "cpuTimeUs": 21768056,
+            "errors": 0,
+            "requests": 540,
+            "subrequests": 1603
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T11:00:00Z",
+            "scriptName": "wfpl-shelf",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 264,
+            "cpuTimeP90": 486,
+            "cpuTimeP99": 3519,
+            "cpuTimeP999": 24078
+          },
+          "sum": {
+            "cpuTimeUs": 62455715,
+            "errors": 0,
+            "requests": 114507,
+            "subrequests": 6
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T11:00:00Z",
+            "scriptName": "wfpl-shelf",
+            "status": "exceededMemory"
+          },
+          "quantiles": {
+            "cpuTimeP50": 179479,
+            "cpuTimeP90": 257315,
+            "cpuTimeP99": 257315,
+            "cpuTimeP999": 257315
+          },
+          "sum": {
+            "cpuTimeUs": 612584,
+            "errors": 3,
+            "requests": 3,
+            "subrequests": 0
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T09:00:00Z",
+            "scriptName": "__unknown__",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 270,
+            "cpuTimeP90": 270,
+            "cpuTimeP99": 270,
+            "cpuTimeP999": 270
+          },
+          "sum": {
+            "cpuTimeUs": 270,
+            "errors": 0,
+            "requests": 1,
+            "subrequests": 0
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "scriptName": "wfpl-shelf",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 1375,
+            "cpuTimeP90": 19120,
+            "cpuTimeP99": 138964,
+            "cpuTimeP999": 455053
+          },
+          "sum": {
+            "cpuTimeUs": 11844712,
+            "errors": 0,
+            "requests": 1206,
+            "subrequests": 1237
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T11:00:00Z",
+            "scriptName": "wfpl-shelf",
+            "status": "scriptThrewException"
+          },
+          "quantiles": {
+            "cpuTimeP50": 4111,
+            "cpuTimeP90": 5620,
+            "cpuTimeP99": 5620,
+            "cpuTimeP999": 5620
+          },
+          "sum": {
+            "cpuTimeUs": 11013,
+            "errors": 3,
+            "requests": 3,
+            "subrequests": 6
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "scriptName": "wfpl-second",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 322,
+            "cpuTimeP90": 322,
+            "cpuTimeP99": 322,
+            "cpuTimeP999": 322
+          },
+          "sum": {
+            "cpuTimeUs": 322,
+            "errors": 0,
+            "requests": 1,
+            "subrequests": 0
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T09:00:00Z",
+            "scriptName": "wfpl-shelf",
+            "status": "exceededResources"
+          },
+          "quantiles": {
+            "cpuTimeP50": 10000,
+            "cpuTimeP90": 10000,
+            "cpuTimeP99": 2020000,
+            "cpuTimeP999": 2495377
+          },
+          "sum": {
+            "cpuTimeUs": 10495095,
+            "errors": 220,
+            "requests": 220,
+            "subrequests": 162
+          }
+        }
+      ]
+    },
+    "scheduled": {
+      "rows": [
+        {
+          "cpuTimeUs": 5620,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-01T11:30:58Z",
+          "scheduledDatetime": "2026-12-01T11:30:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "scriptThrewException"
+        },
+        {
+          "cpuTimeUs": 4111,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-01T11:45:58Z",
+          "scheduledDatetime": "2026-12-01T11:45:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "scriptThrewException"
+        },
+        {
+          "cpuTimeUs": 5940,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-01T10:01:00Z",
+          "scheduledDatetime": "2026-12-01T10:00:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "success"
+        },
+        {
+          "cpuTimeUs": 3826,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-01T10:30:58Z",
+          "scheduledDatetime": "2026-12-01T10:30:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "success"
+        },
+        {
+          "cpuTimeUs": 3317,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-01T10:15:58Z",
+          "scheduledDatetime": "2026-12-01T10:15:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "success"
+        },
+        {
+          "cpuTimeUs": 5174,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-01T11:00:58Z",
+          "scheduledDatetime": "2026-12-01T11:00:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "success"
+        },
+        {
+          "cpuTimeUs": 5414,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-01T10:45:58Z",
+          "scheduledDatetime": "2026-12-01T10:45:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "success"
+        },
+        {
+          "cpuTimeUs": 3656,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-01T11:15:58Z",
+          "scheduledDatetime": "2026-12-01T11:15:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "success"
+        }
+      ]
+    },
+    "d1": {
+      "rows": [
+        {
+          "dimensions": {
+            "databaseId": "7a0b43f7-35d2-451d-8532-c09161fa9e58",
+            "datetimeHour": "2026-12-01T09:00:00Z"
+          },
+          "sum": {
+            "readQueries": 1,
+            "rowsRead": 5,
+            "rowsWritten": 10,
+            "writeQueries": 3
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "datetimeHour": "2026-12-01T11:00:00Z"
+          },
+          "sum": {
+            "readQueries": 4,
+            "rowsRead": 20,
+            "rowsWritten": 13,
+            "writeQueries": 7
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "datetimeHour": "2026-12-01T10:00:00Z"
+          },
+          "sum": {
+            "readQueries": 11437,
+            "rowsRead": 18039088,
+            "rowsWritten": 190244,
+            "writeQueries": 457
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "7a0b43f7-35d2-451d-8532-c09161fa9e58",
+            "datetimeHour": "2026-12-01T10:00:00Z"
+          },
+          "sum": {
+            "readQueries": 1,
+            "rowsRead": 262,
+            "rowsWritten": 268,
+            "writeQueries": 268
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "datetimeHour": "2026-12-01T09:00:00Z"
+          },
+          "sum": {
+            "readQueries": 13222,
+            "rowsRead": 14,
+            "rowsWritten": 23,
+            "writeQueries": 10
+          }
+        }
+      ]
+    },
+    "d1Queries": {
+      "rows": [
+        {
+          "count": 250,
+          "dimensions": {
+            "databaseId": "7a0b43f7-35d2-451d-8532-c09161fa9e58"
+          },
+          "sum": {
+            "rowsRead": 47,
+            "rowsWritten": 256
+          }
+        },
+        {
+          "count": 24374,
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7"
+          },
+          "sum": {
+            "rowsRead": 19455873,
+            "rowsWritten": 178967
+          }
+        }
+      ]
+    },
+    "d1Storage": {
+      "rows": [
+        {
+          "dimensions": {
+            "databaseId": "7a0b43f7-35d2-451d-8532-c09161fa9e58",
+            "date": "2026-12-01"
+          },
+          "max": {
+            "databaseSizeBytes": 495128580
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "date": "2026-12-01"
+          },
+          "max": {
+            "databaseSizeBytes": 2330624
+          }
+        }
+      ]
+    },
+    "kv": {
+      "rows": [
+        {
+          "dimensions": {
+            "actionType": "list",
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "namespaceId": "a45068684c8046a4910ffbc96dc4601c"
+          },
+          "sum": {
+            "requests": 4063
+          }
+        },
+        {
+          "dimensions": {
+            "actionType": "read",
+            "datetimeHour": "2026-12-01T11:00:00Z",
+            "namespaceId": "a45068684c8046a4910ffbc96dc4601c"
+          },
+          "sum": {
+            "requests": 4
+          }
+        },
+        {
+          "dimensions": {
+            "actionType": "write",
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "namespaceId": "a45068684c8046a4910ffbc96dc4601c"
+          },
+          "sum": {
+            "requests": 6601
+          }
+        },
+        {
+          "dimensions": {
+            "actionType": "write",
+            "datetimeHour": "2026-12-01T09:00:00Z",
+            "namespaceId": "a45068684c8046a4910ffbc96dc4601c"
+          },
+          "sum": {
+            "requests": 1
+          }
+        },
+        {
+          "dimensions": {
+            "actionType": "read",
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "namespaceId": "a45068684c8046a4910ffbc96dc4601c"
+          },
+          "sum": {
+            "requests": 204186
+          }
+        },
+        {
+          "dimensions": {
+            "actionType": "read",
+            "datetimeHour": "2026-12-01T09:00:00Z",
+            "namespaceId": "a45068684c8046a4910ffbc96dc4601c"
+          },
+          "sum": {
+            "requests": 5857
+          }
+        }
+      ]
+    }
+  },
+  "totals": {
+    "workers_requests": 116724,
+    "workers_errors": 462,
+    "scheduled_invocations": 8,
+    "d1_rows_read": 18039389,
+    "d1_rows_written": 190558,
+    "kv_by_action": {
+      "list": 4063,
+      "read": 210047,
+      "write": 6602
+    }
+  }
+}

@@ -39,6 +39,7 @@ Write routes need `API_TOKEN`. The `/lab/*` routes used by the probes need `LAB_
 | `probe-requests-daily.mjs` | 100,000 requests a day | send until the limit, keep going, check what else still answers; `--watch` for the 00:00 UTC reset |
 | `probe-cron.mjs` | 5 Cron Triggers per account | deploy a second Worker with 4, then 5 triggers |
 | `probe-size.mjs` | 64 MiB Worker size, 1 s startup | deploy incompressible bundles of 1 to 65 MiB |
+| `probe-check.mjs` | is an allowance still used up? | one recorded request per path, for late and after-reset checks |
 | `analytics.mjs` | what Cloudflare reports | GraphQL Analytics for the same windows |
 
 `limits.json` holds the documented value, scope and reset of every limit, with the source page and the date it was checked.
@@ -51,14 +52,18 @@ The probes use up account-wide daily limits on purpose. **Never run them on an a
 export CLOUDFLARE_ACCOUNT_ID=...   # the test account
 export CLOUDFLARE_API_TOKEN=...    # Workers Scripts Edit, D1 Edit, Workers KV Storage Edit,
                                    # Account Analytics Read, Workers Tail Read
-npx wrangler d1 create wfpl-shelf          # put the ids into wrangler.jsonc
+npx wrangler d1 create wfpl-shelf
 npx wrangler d1 create wfpl-storage
 npx wrangler kv namespace create wfpl-cache
-npx wrangler d1 migrations apply DB --remote
-npx wrangler d1 migrations apply DB_STORAGE --remote
-npx wrangler secret put API_TOKEN
-npx wrangler secret put LAB_TOKEN
-npx wrangler deploy --var PROBE_TARGET:http://<vm-ip-with-dashes>.sslip.io
+# Copy wrangler.jsonc to wrangler.cloud.jsonc (git-ignored), put the three ids
+# and PROBE_TARGET (http://<vm-ip-with-dashes>.sslip.io) into the copy.
+W="npx wrangler -c wrangler.cloud.jsonc"
+$W d1 migrations apply DB --remote
+$W d1 migrations apply DB_STORAGE --remote
+$W secret put API_TOKEN
+$W secret put LAB_TOKEN
+$W deploy
+npx wrangler deploy -c probes/second/wrangler.jsonc   # used while over the request limit
 node scripts/preflight.mjs
 ```
 
@@ -71,9 +76,16 @@ node scripts/probe-subrequests.mjs
 node scripts/analytics.mjs --today
 ```
 
-Order matters, because a used-up daily limit stays used up until 00:00 UTC: per-invocation probes first, then KV and D1, then requests late in the UTC day.
+Order matters, and two of our own mistakes are why:
+
+- A used-up daily limit stays used up until 00:00 UTC, so run per-invocation probes first, then KV and D1, then requests late in the UTC day.
+- Heavy CPU requests spend an allowance that later requests on the same Worker inherit. Leave the Worker idle for 10 minutes before any probe after a CPU-heavy one, or its requests can die with Error 1102 for reasons that have nothing to do with the limit you are measuring.
+- The daily limits are enforced minutes late. A burn that stops itself a minute after passing the limit never sees the refusal; follow it with `scripts/probe-check.mjs` over the next 15 minutes.
+- `wrangler tail` drops events above roughly 1 request a second, so CPU numbers come from a sample. Keep probe rates low where CPU time matters.
 
 ## Results
+
+The write-up of the 2026-12-01 run is [Cloudflare Workers Free Plan Limits, Measured](https://devops-daily.com/posts/cloudflare-workers-free-plan-limits-measured). The raw run files are in `results/cloud/2026-12-01/`, the runs we threw away (and why) in `results/discarded/`, and `results/CODE_VERSIONS.md` maps each code hash to a commit. The test VM's IP, the account id and the account's workers.dev subdomain were replaced with placeholders after the run.
 
 Every run writes `results/<local|cloud>/<UTC day>/<probe>-<run id>.jsonl`. Each line carries the schema version, run id, probe, mode and a hash of the code and inputs (`results/schema.json`). `npm run summarize -- --mode cloud` checks every line, refuses runs made with different code, joins the ladder runs with the tail events, and writes `summary.md`.
 

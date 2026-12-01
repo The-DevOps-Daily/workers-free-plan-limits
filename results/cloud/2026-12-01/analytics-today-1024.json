@@ -1,0 +1,225 @@
+{
+  "window": {
+    "from": "2026-12-01T00:00:00Z",
+    "to": "2026-12-01T10:24:24Z"
+  },
+  "fetched_at": "2026-12-01T10:24:24.862Z",
+  "datasets": {
+    "workers": {
+      "rows": [
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "scriptName": "__unknown__",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 12189,
+            "cpuTimeP90": 25827,
+            "cpuTimeP99": 416011,
+            "cpuTimeP999": 480924
+          },
+          "sum": {
+            "cpuTimeUs": 9019810,
+            "errors": 0,
+            "requests": 364,
+            "subrequests": 1229
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "scriptName": "__unknown__",
+            "status": "exceededResources"
+          },
+          "quantiles": {
+            "cpuTimeP50": 10000,
+            "cpuTimeP90": 174470,
+            "cpuTimeP99": 174470,
+            "cpuTimeP999": 174470
+          },
+          "sum": {
+            "cpuTimeUs": 224470,
+            "errors": 6,
+            "requests": 6,
+            "subrequests": 56
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T09:00:00Z",
+            "scriptName": "__unknown__",
+            "status": "exceededResources"
+          },
+          "quantiles": {
+            "cpuTimeP50": 10000,
+            "cpuTimeP90": 10000,
+            "cpuTimeP99": 2020000,
+            "cpuTimeP999": 2495377
+          },
+          "sum": {
+            "cpuTimeUs": 10495095,
+            "errors": 220,
+            "requests": 220,
+            "subrequests": 162
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "scriptName": "__unknown__",
+            "status": "clientDisconnected"
+          },
+          "quantiles": {
+            "cpuTimeP50": 4967,
+            "cpuTimeP90": 4967,
+            "cpuTimeP99": 4967,
+            "cpuTimeP999": 4967
+          },
+          "sum": {
+            "cpuTimeUs": 4967,
+            "errors": 0,
+            "requests": 1,
+            "subrequests": 0
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T09:00:00Z",
+            "scriptName": "__unknown__",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 7539,
+            "cpuTimeP90": 89235,
+            "cpuTimeP99": 738273,
+            "cpuTimeP999": 1063518
+          },
+          "sum": {
+            "cpuTimeUs": 21768326,
+            "errors": 0,
+            "requests": 541,
+            "subrequests": 1603
+          }
+        }
+      ]
+    },
+    "scheduled": {
+      "rows": [
+        {
+          "cpuTimeUs": 5940,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-01T10:01:00Z",
+          "scheduledDatetime": "2026-12-01T10:00:58Z",
+          "scriptName": "__unknown__",
+          "status": "success"
+        },
+        {
+          "cpuTimeUs": 3317,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-01T10:15:58Z",
+          "scheduledDatetime": "2026-12-01T10:15:58Z",
+          "scriptName": "__unknown__",
+          "status": "success"
+        }
+      ]
+    },
+    "d1": {
+      "rows": [
+        {
+          "dimensions": {
+            "databaseId": "7a0b43f7-35d2-451d-8532-c09161fa9e58",
+            "datetimeHour": "2026-12-01T09:00:00Z"
+          },
+          "sum": {
+            "readQueries": 1,
+            "rowsRead": 5,
+            "rowsWritten": 10,
+            "writeQueries": 3
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "datetimeHour": "2026-12-01T10:00:00Z"
+          },
+          "sum": {
+            "readQueries": 11057,
+            "rowsRead": 4,
+            "rowsWritten": 4,
+            "writeQueries": 2
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "datetimeHour": "2026-12-01T09:00:00Z"
+          },
+          "sum": {
+            "readQueries": 13222,
+            "rowsRead": 14,
+            "rowsWritten": 23,
+            "writeQueries": 10
+          }
+        }
+      ]
+    },
+    "d1Queries": {
+      "rows": [
+        {
+          "count": 4,
+          "dimensions": {
+            "databaseId": "7a0b43f7-35d2-451d-8532-c09161fa9e58"
+          },
+          "sum": {
+            "rowsRead": 5,
+            "rowsWritten": 10
+          }
+        },
+        {
+          "count": 23469,
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7"
+          },
+          "sum": {
+            "rowsRead": 21,
+            "rowsWritten": 20
+          }
+        }
+      ]
+    },
+    "d1Storage": {
+      "rows": [
+        {
+          "dimensions": {
+            "databaseId": "7a0b43f7-35d2-451d-8532-c09161fa9e58",
+            "date": "2026-12-01"
+          },
+          "max": {
+            "databaseSizeBytes": 28672
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "date": "2026-12-01"
+          },
+          "max": {
+            "databaseSizeBytes": 53248
+          }
+        }
+      ]
+    },
+    "kv": {
+      "rows": []
+    }
+  },
+  "totals": {
+    "workers_requests": 1132,
+    "workers_errors": 226,
+    "scheduled_invocations": 2,
+    "d1_rows_read": 23,
+    "d1_rows_written": 37,
+    "kv_by_action": {}
+  }
+}

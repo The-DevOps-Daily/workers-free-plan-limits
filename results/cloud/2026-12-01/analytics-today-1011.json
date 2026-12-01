@@ -1,0 +1,179 @@
+{
+  "window": {
+    "from": "2026-12-01T00:00:00Z",
+    "to": "2026-12-01T10:11:04Z"
+  },
+  "fetched_at": "2026-12-01T10:11:04.297Z",
+  "datasets": {
+    "workers": {
+      "rows": [
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T10:00:00Z",
+            "scriptName": "__unknown__",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 19546,
+            "cpuTimeP90": 124129,
+            "cpuTimeP99": 178550,
+            "cpuTimeP999": 178550
+          },
+          "sum": {
+            "cpuTimeUs": 2029457,
+            "errors": 0,
+            "requests": 63,
+            "subrequests": 1078
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T09:00:00Z",
+            "scriptName": "__unknown__",
+            "status": "exceededResources"
+          },
+          "quantiles": {
+            "cpuTimeP50": 10000,
+            "cpuTimeP90": 10000,
+            "cpuTimeP99": 2020000,
+            "cpuTimeP999": 2495377
+          },
+          "sum": {
+            "cpuTimeUs": 10495095,
+            "errors": 220,
+            "requests": 220,
+            "subrequests": 162
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-01T09:00:00Z",
+            "scriptName": "__unknown__",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 7539,
+            "cpuTimeP90": 89235,
+            "cpuTimeP99": 738273,
+            "cpuTimeP999": 1063518
+          },
+          "sum": {
+            "cpuTimeUs": 21768326,
+            "errors": 0,
+            "requests": 541,
+            "subrequests": 1603
+          }
+        }
+      ]
+    },
+    "scheduled": {
+      "rows": [
+        {
+          "cpuTimeUs": 5940,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-01T10:01:00Z",
+          "scheduledDatetime": "2026-12-01T10:00:58Z",
+          "scriptName": "__unknown__",
+          "status": "success"
+        }
+      ]
+    },
+    "d1": {
+      "rows": [
+        {
+          "dimensions": {
+            "databaseId": "7a0b43f7-35d2-451d-8532-c09161fa9e58",
+            "datetimeHour": "2026-12-01T09:00:00Z"
+          },
+          "sum": {
+            "readQueries": 1,
+            "rowsRead": 5,
+            "rowsWritten": 10,
+            "writeQueries": 3
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "datetimeHour": "2026-12-01T10:00:00Z"
+          },
+          "sum": {
+            "readQueries": 6631,
+            "rowsRead": 2,
+            "rowsWritten": 2,
+            "writeQueries": 1
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "datetimeHour": "2026-12-01T09:00:00Z"
+          },
+          "sum": {
+            "readQueries": 13222,
+            "rowsRead": 14,
+            "rowsWritten": 23,
+            "writeQueries": 10
+          }
+        }
+      ]
+    },
+    "d1Queries": {
+      "rows": [
+        {
+          "count": 4,
+          "dimensions": {
+            "databaseId": "7a0b43f7-35d2-451d-8532-c09161fa9e58"
+          },
+          "sum": {
+            "rowsRead": 5,
+            "rowsWritten": 10
+          }
+        },
+        {
+          "count": 19327,
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7"
+          },
+          "sum": {
+            "rowsRead": 19,
+            "rowsWritten": 18
+          }
+        }
+      ]
+    },
+    "d1Storage": {
+      "rows": [
+        {
+          "dimensions": {
+            "databaseId": "7a0b43f7-35d2-451d-8532-c09161fa9e58",
+            "date": "2026-12-01"
+          },
+          "max": {
+            "databaseSizeBytes": 28672
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "date": "2026-12-01"
+          },
+          "max": {
+            "databaseSizeBytes": 53248
+          }
+        }
+      ]
+    },
+    "kv": {
+      "rows": []
+    }
+  },
+  "totals": {
+    "workers_requests": 824,
+    "workers_errors": 220,
+    "scheduled_invocations": 1,
+    "d1_rows_read": 21,
+    "d1_rows_written": 35,
+    "kv_by_action": {}
+  }
+}
