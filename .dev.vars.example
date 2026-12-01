@@ -1,0 +1,6 @@
+# Local only. In the cloud, set these with `wrangler secret put`.
+# Bearer token for POST/DELETE on /api/bookmarks.
+API_TOKEN=change-me-api-token-at-least-32-characters
+# Bearer token for the /lab/* probe routes. Leave it unset in a real
+# deployment: without it every /lab route answers 404.
+LAB_TOKEN=change-me-lab-token-at-least-32-characters

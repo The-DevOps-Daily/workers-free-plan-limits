@@ -1,0 +1,27 @@
+{
+  "name": "workers-free-plan-limits",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "wrangler dev --port 8811",
+    "db:migrate:local": "wrangler d1 migrations apply DB --local && wrangler d1 migrations apply DB_STORAGE --local",
+    "check": "tsc --noEmit",
+    "target": "node scripts/target-server.mjs",
+    "dry-run": "bash scripts/dry-run.sh",
+    "summarize": "node scripts/summarize.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261116.1",
+    "typescript": "7.0.2",
+    "wrangler": "4.163.0"
+  },
+  "allowScripts": {
+    "workerd@1.20261116.1": true,
+    "esbuild@0.28.2": true
+  }
+}

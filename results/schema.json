@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/The-DevOps-Daily/workers-free-plan-limits/results/schema.json",
+  "title": "wfpl-result/1: one line of a probe run file",
+  "description": "Every probe writes results/<mode>/<UTC day>/<probe>-<run_id>.jsonl. The first line is run_start, the last is run_end; the lines between are probe-specific. Tail files (tail-*.jsonl) use a different shape: { received_at, event } with the raw wrangler tail event.",
+  "type": "object",
+  "required": ["schema", "type", "run_id", "probe", "mode", "code_hash", "seq", "ts"],
+  "properties": {
+    "schema": { "const": "wfpl-result/1" },
+    "type": { "enum": ["run_start", "run_end", "request", "app_check", "bucket", "sample", "other_check", "watch", "build", "deploy", "cleanup"] },
+    "run_id": { "type": "string", "description": "UTC start time plus 6 random hex characters" },
+    "probe": { "type": "string", "examples": ["ladder-cpu", "subrequests", "d1-writes", "kv-reads", "requests-daily", "size", "cron"] },
+    "mode": { "enum": ["local", "cloud"], "description": "local = wrangler dev, no limits enforced; cloud = a deployed Worker on a dedicated free account" },
+    "code_hash": { "type": "string", "pattern": "^[0-9a-f]{16}$", "description": "sha256 of src, scripts, migrations, probes, configs and limits.json; the summarizer refuses mixed hashes" },
+    "seq": { "type": "integer", "minimum": 0 },
+    "ts": { "type": "string", "format": "date-time" },
+    "params": { "type": "object", "description": "run_start: the probe's options" },
+    "limits_verified_on": { "type": "string", "description": "run_start: verified_on from limits.json" },
+    "summary": { "description": "run_end: the probe's own summary" },
+    "pid": { "type": "string", "description": "request: probe id, logged by the Worker so tail events can be joined" },
+    "outcome": { "type": "string", "description": "http<status>, cf<code> for a Cloudflare error page (cf1027, cf1102), app_error, or client:<code>" },
+    "http": {
+      "type": "object",
+      "properties": {
+        "status": { "type": "integer" },
+        "ms": { "type": "integer", "description": "client-side round trip" },
+        "ray": { "type": ["string", "null"] },
+        "cf_error": { "type": ["integer", "null"] },
+        "body_head": { "type": ["string", "null"], "description": "first 300 characters when the body was not this Worker's JSON" }
+      }
+    },
+    "worker": { "description": "the Worker's JSON response, when it answered" },
+    "d1": { "description": "D1 queries, rows read and rows written for this request, from D1's own meta" }
+  }
+}

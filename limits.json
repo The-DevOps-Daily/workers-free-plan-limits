@@ -1,0 +1,30 @@
+{
+  "verified_on": "2026-12-01",
+  "note": "Workers Free plan limits as published by Cloudflare on the verified_on date. The probes read their thresholds from this file. Re-check the sources before a new run and update verified_on.",
+  "limits": [
+    { "id": "requests_per_day", "value": 100000, "unit": "requests", "scope": "account", "reset": "00:00 UTC", "documented_behaviour": "Error 1027. On a route: fail open bypasses the Worker, fail closed returns the 1027 page.", "source": "https://developers.cloudflare.com/workers/platform/limits/#daily-requests" },
+    { "id": "static_asset_requests", "value": null, "unit": "requests", "scope": "account", "documented_behaviour": "Requests to static assets are free and unlimited.", "source": "https://developers.cloudflare.com/workers/platform/pricing/#workers" },
+    { "id": "cpu_ms_per_request", "value": 10, "unit": "ms", "scope": "invocation", "documented_behaviour": "Some built-in flexibility for infrequent overruns; terminated if hit consistently. Error 1102, outcome exceededCpu.", "source": "https://developers.cloudflare.com/workers/platform/limits/#cpu-time" },
+    { "id": "cpu_ms_per_cron", "value": 10, "unit": "ms", "scope": "invocation", "source": "https://developers.cloudflare.com/workers/platform/limits/#cpu-time" },
+    { "id": "memory_mb", "value": 128, "unit": "MB", "scope": "isolate", "documented_behaviour": "Error 1102, outcome exceededMemory.", "source": "https://developers.cloudflare.com/workers/platform/limits/#memory" },
+    { "id": "subrequests_per_invocation", "value": 50, "unit": "subrequests", "scope": "invocation", "documented_behaviour": "Each redirect in a chain counts.", "source": "https://developers.cloudflare.com/workers/platform/limits/#subrequests" },
+    { "id": "internal_subrequests_per_invocation", "value": 1000, "unit": "subrequests", "scope": "invocation", "documented_behaviour": "Subrequests to Cloudflare services such as KV and D1.", "source": "https://developers.cloudflare.com/workers/platform/limits/#subrequests" },
+    { "id": "d1_queries_per_invocation", "value": 50, "unit": "queries", "scope": "invocation", "documented_behaviour": "A db.batch() counts as one query. Error: Too many API requests by single Worker invocation.", "source": "https://developers.cloudflare.com/d1/platform/limits/" },
+    { "id": "kv_operations_per_invocation", "value": 1000, "unit": "operations", "scope": "invocation", "documented_behaviour": "A bulk read counts as one operation.", "source": "https://developers.cloudflare.com/kv/platform/limits/" },
+    { "id": "worker_size_mib", "value": 64, "unit": "MiB uncompressed", "scope": "worker", "source": "https://developers.cloudflare.com/workers/platform/limits/#worker-size" },
+    { "id": "worker_startup_ms", "value": 1000, "unit": "ms", "scope": "worker", "documented_behaviour": "Deploy rejected with error 10021.", "source": "https://developers.cloudflare.com/workers/platform/limits/#worker-startup-time" },
+    { "id": "cron_triggers_per_account", "value": 5, "unit": "triggers", "scope": "account", "source": "https://developers.cloudflare.com/workers/platform/limits/#account-plan-limits" },
+    { "id": "d1_rows_read_per_day", "value": 5000000, "unit": "rows", "scope": "account", "reset": "00:00 UTC", "documented_behaviour": "You will not be able to run queries against D1; the D1 API returns errors.", "source": "https://developers.cloudflare.com/d1/platform/pricing/" },
+    { "id": "d1_rows_written_per_day", "value": 100000, "unit": "rows", "scope": "account", "reset": "00:00 UTC", "documented_behaviour": "Same as rows read.", "source": "https://developers.cloudflare.com/d1/platform/pricing/" },
+    { "id": "d1_database_size_mb", "value": 500, "unit": "MB", "scope": "database", "documented_behaviour": "Delete data before you can insert new data.", "source": "https://developers.cloudflare.com/d1/platform/limits/" },
+    { "id": "d1_storage_per_account_gb", "value": 5, "unit": "GB", "scope": "account", "source": "https://developers.cloudflare.com/d1/platform/limits/" },
+    { "id": "d1_databases_per_account", "value": 10, "unit": "databases", "scope": "account", "source": "https://developers.cloudflare.com/d1/platform/limits/" },
+    { "id": "kv_reads_per_day", "value": 100000, "unit": "keys", "scope": "account", "reset": "00:00 UTC", "documented_behaviour": "Further operations of that type fail with an error. Bulk reads are billed per key read.", "source": "https://developers.cloudflare.com/kv/platform/pricing/" },
+    { "id": "kv_writes_per_day", "value": 1000, "unit": "keys", "scope": "account", "reset": "00:00 UTC", "source": "https://developers.cloudflare.com/kv/platform/pricing/" },
+    { "id": "kv_deletes_per_day", "value": 1000, "unit": "keys", "scope": "account", "reset": "00:00 UTC", "source": "https://developers.cloudflare.com/kv/platform/pricing/" },
+    { "id": "kv_lists_per_day", "value": 1000, "unit": "requests", "scope": "account", "reset": "00:00 UTC", "source": "https://developers.cloudflare.com/kv/platform/pricing/" },
+    { "id": "kv_same_key_writes", "value": 1, "unit": "per second", "scope": "key", "source": "https://developers.cloudflare.com/kv/platform/limits/" },
+    { "id": "logs_ingestion_per_day", "value": 0.5, "unit": "GB", "scope": "account", "reset": "00:00 UTC", "documented_behaviour": "Ingestion stops until 00:00 UTC; Workers Logs, Traces and other Observability products share it. Effective 2026-12-01; earlier: 200,000 log events a day, 3 days.", "source": "https://developers.cloudflare.com/observability/pricing/" },
+    { "id": "graphql_queries", "value": 300, "unit": "queries per 5 minutes", "scope": "user", "source": "https://developers.cloudflare.com/analytics/graphql-api/limits/" }
+  ]
+}

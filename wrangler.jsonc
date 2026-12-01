@@ -1,0 +1,48 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wfpl-shelf",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-15",
+  "workers_dev": true,
+  // Workers Logs. On the free plan, ingestion stops for the rest of the UTC
+  // day after 0.5 GB (Cloudflare Observability pricing from 2026-12-01).
+  "observability": { "enabled": true, "head_sampling_rate": 1 },
+  // One Cron Trigger. The free plan allows 5 per account, across all Workers.
+  "triggers": { "crons": ["*/15 * * * *"] },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "wfpl-shelf",
+      // Replace with the id `wrangler d1 create wfpl-shelf` prints.
+      "database_id": "00000000-0000-0000-0000-000000000001",
+      "migrations_dir": "migrations"
+    },
+    {
+      // A second database used only by the storage probe, so filling it to
+      // the 500 MB limit never touches the app's data.
+      "binding": "DB_STORAGE",
+      "database_name": "wfpl-storage",
+      "database_id": "00000000-0000-0000-0000-000000000002",
+      "migrations_dir": "migrations-storage"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "CACHE",
+      // Replace with the id `wrangler kv namespace create wfpl-cache` prints.
+      "id": "00000000000000000000000000000003"
+    }
+  ],
+  "vars": {
+    // How many bookmarks the cron re-checks per run. Each check is one
+    // fetch() subrequest; the free plan allows 50 per invocation.
+    "CHECK_BATCH": "40",
+    // "1" adds the D1 rows read and written by each request as response
+    // headers and waits for every write before answering.
+    "METRICS": "0",
+    // Base URL the /lab/subrequests probe and the unfurl probe fetch from.
+    // Workers cannot fetch a bare IP address, so use a hostname
+    // (for a test VM, <ip-with-dashes>.sslip.io works).
+    "PROBE_TARGET": "http://127.0.0.1:8812"
+  }
+}
