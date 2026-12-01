@@ -110,7 +110,14 @@ export function openRun(probe, mode, params) {
 // Plain-text clients get "error code: 1102"; browser-like clients get an HTML
 // page with <span class="cf-error-code">1102</span>.
 const CF_ERROR = /error code: (\d{4})|cf-error-code">(\d{4})<|Error (\d{4})/i;
-export const redactHost = (s) => s?.replace(/[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev/gi, "<worker>.<subdomain>.workers.dev") ?? s;
+// Results are published: keep the workers.dev host and the account id out.
+export const redactHost = (s) => {
+  if (typeof s !== "string") return s;
+  let out = s.replace(/[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev/gi, "<worker>.<subdomain>.workers.dev");
+  const id = process.env.CLOUDFLARE_ACCOUNT_ID;
+  if (id) out = out.split(id).join("<account>");
+  return out;
+};
 
 // One HTTP call. Platform errors (1027, 1102, ...) come back as Cloudflare
 // pages, not as this Worker's JSON, so they are parsed from the body.
