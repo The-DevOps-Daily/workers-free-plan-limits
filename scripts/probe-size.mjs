@@ -52,8 +52,15 @@ for (const mib of o.mib.split(",").map(Number)) {
     if (dep.code === 0) {
       const url = out.match(/https:\/\/\S+\.workers\.dev/)?.[0];
       if (url) {
-        const r = await fetch(url).catch((e) => ({ status: 0, text: async () => String(e) }));
-        rec.deploy.first_request = { status: r.status, body: (await r.text()).slice(0, 100) };
+        // A new workers.dev Worker can answer 404 for a few seconds after
+        // the deploy, so retry for up to a minute before recording.
+        let r;
+        for (let t = 0; t < 20; t++) {
+          r = await fetch(url).catch((e) => ({ status: 0, text: async () => String(e) }));
+          if (r.status !== 404) break;
+          await new Promise((res) => setTimeout(res, 3000));
+        }
+        rec.deploy.first_request = { status: r.status, body: redact((await r.text()).slice(0, 100)) };
       }
       const del = wrangler(["delete", "--name", name, "--force"]);
       rec.deploy.deleted = del.code === 0;
