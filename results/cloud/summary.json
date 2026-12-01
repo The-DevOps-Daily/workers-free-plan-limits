@@ -2758,6 +2758,2855 @@
           }
         }
       }
+    },
+    {
+      "run_id": "20261201T121452Z-360c43",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T121452Z-360c43.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T121522Z-ff0bd0",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T121522Z-ff0bd0.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T121553Z-7e2278",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T121553Z-7e2278.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T121623Z-2caaef",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T121623Z-2caaef.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T121654Z-1c17ac",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T121654Z-1c17ac.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T121724Z-e52fe2",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T121724Z-e52fe2.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T121755Z-f0002a",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T121755Z-f0002a.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T121825Z-d21639",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T121825Z-d21639.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T121855Z-887ac1",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T121855Z-887ac1.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T121926Z-2d6d81",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T121926Z-2d6d81.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T121956Z-0930a6",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T121956Z-0930a6.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122027Z-85de33",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122027Z-85de33.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122058Z-4854af",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122058Z-4854af.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122128Z-eb2d7c",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122128Z-eb2d7c.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122159Z-1083fb",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122159Z-1083fb.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122229Z-a988a3",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122229Z-a988a3.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122259Z-454cde",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122259Z-454cde.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122330Z-3f4919",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122330Z-3f4919.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122401Z-294416",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122401Z-294416.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122431Z-8f2dd8",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122431Z-8f2dd8.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122502Z-385cd3",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122502Z-385cd3.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122532Z-da72bb",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122532Z-da72bb.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122603Z-4bbc4a",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122603Z-4bbc4a.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122633Z-0b292a",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122633Z-0b292a.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122704Z-8e1805",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122704Z-8e1805.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122734Z-b29dbf",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122734Z-b29dbf.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122805Z-f9be71",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122805Z-f9be71.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122835Z-ed2e18",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122835Z-ed2e18.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122905Z-4d6352",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122905Z-4d6352.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T122936Z-40a699",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T122936Z-40a699.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123006Z-b6731b",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123006Z-b6731b.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123037Z-7b02b1",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123037Z-7b02b1.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123107Z-b8ca32",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123107Z-b8ca32.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123137Z-5a5438",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123137Z-5a5438.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123208Z-9eb7fb",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123208Z-9eb7fb.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123238Z-42928a",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123238Z-42928a.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123309Z-b70e27",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123309Z-b70e27.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123339Z-fb2464",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123339Z-fb2464.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123410Z-3ea96f",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123410Z-3ea96f.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123440Z-90de3b",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123440Z-90de3b.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123510Z-9e71c7",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123510Z-9e71c7.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123541Z-9012c8",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123541Z-9012c8.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123611Z-446204",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123611Z-446204.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123642Z-241f86",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123642Z-241f86.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123712Z-6cc42b",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123712Z-6cc42b.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123743Z-adb9bc",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123743Z-adb9bc.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123813Z-c6e8cb",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123813Z-c6e8cb.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123843Z-fb6cb6",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123843Z-fb6cb6.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123914Z-225972",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123914Z-225972.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T123944Z-c575ab",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T123944Z-c575ab.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124015Z-76fd6f",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124015Z-76fd6f.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124045Z-06825b",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124045Z-06825b.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124116Z-769a92",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124116Z-769a92.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124146Z-ae59b5",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124146Z-ae59b5.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124216Z-315710",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124216Z-315710.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124247Z-e16586",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124247Z-e16586.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124317Z-281401",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124317Z-281401.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124348Z-c489a4",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124348Z-c489a4.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124418Z-e930cb",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124418Z-e930cb.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124448Z-14a2bd",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124448Z-14a2bd.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124519Z-dd05af",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124519Z-dd05af.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124549Z-7a3f65",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124549Z-7a3f65.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124619Z-cc6664",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124619Z-cc6664.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124650Z-177a66",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124650Z-177a66.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124720Z-112bac",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124720Z-112bac.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124751Z-dbe311",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124751Z-dbe311.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124821Z-f0c6ea",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124821Z-f0c6ea.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124851Z-0b74ee",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124851Z-0b74ee.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124921Z-3115b8",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124921Z-3115b8.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T124952Z-9ac978",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T124952Z-9ac978.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125022Z-c3f1e8",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125022Z-c3f1e8.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125053Z-cf831e",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125053Z-cf831e.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125123Z-d0e1d1",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125123Z-d0e1d1.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125154Z-59e6ba",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125154Z-59e6ba.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125224Z-6216d6",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125224Z-6216d6.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125255Z-5ba408",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125255Z-5ba408.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125325Z-e9c3ae",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125325Z-e9c3ae.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125356Z-31639f",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125356Z-31639f.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125426Z-715fe1",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125426Z-715fe1.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125456Z-254c10",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125456Z-254c10.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125527Z-5c7683",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125527Z-5c7683.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125557Z-a195a4",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125557Z-a195a4.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125628Z-24a1f6",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125628Z-24a1f6.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125658Z-41fc49",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125658Z-41fc49.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125728Z-6f1a27",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125728Z-6f1a27.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125759Z-7233c4",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125759Z-7233c4.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125829Z-35f767",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125829Z-35f767.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125859Z-c668a4",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125859Z-c668a4.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T125930Z-b53066",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T125930Z-b53066.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130000Z-df89b6",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130000Z-df89b6.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130031Z-f84c74",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130031Z-f84c74.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130101Z-876c09",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130101Z-876c09.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130132Z-3f2418",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130132Z-3f2418.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130202Z-265b5c",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130202Z-265b5c.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130233Z-9c88db",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130233Z-9c88db.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130303Z-cdd03f",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130303Z-cdd03f.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130334Z-7f2564",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130334Z-7f2564.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130404Z-b80d29",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130404Z-b80d29.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130435Z-844001",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130435Z-844001.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130505Z-da57f5",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130505Z-da57f5.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130536Z-e1a541",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130536Z-e1a541.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130606Z-afbd85",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130606Z-afbd85.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130637Z-b421fb",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130637Z-b421fb.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130707Z-04fe8a",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130707Z-04fe8a.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130738Z-5e852a",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130738Z-5e852a.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130808Z-d58dbd",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130808Z-d58dbd.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130839Z-b35c60",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130839Z-b35c60.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130909Z-fe713a",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130909Z-fe713a.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T130940Z-36d773",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T130940Z-36d773.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131010Z-ef0773",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131010Z-ef0773.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131041Z-4ecdef",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131041Z-4ecdef.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131111Z-7674f4",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131111Z-7674f4.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131141Z-6ed59d",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131141Z-6ed59d.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131212Z-9b8f2c",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131212Z-9b8f2c.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131242Z-df3657",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131242Z-df3657.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131312Z-6baf01",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131312Z-6baf01.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131343Z-a61f79",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131343Z-a61f79.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131413Z-27d50c",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131413Z-27d50c.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131443Z-72df1d",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131443Z-72df1d.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131513Z-f31bd2",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131513Z-f31bd2.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131544Z-3dde0b",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131544Z-3dde0b.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131614Z-acb733",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131614Z-acb733.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131645Z-71578e",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131645Z-71578e.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131715Z-113060",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131715Z-113060.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131745Z-fa885c",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131745Z-fa885c.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131816Z-eccdf9",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131816Z-eccdf9.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131846Z-126ede",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131846Z-126ede.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131917Z-54013a",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131917Z-54013a.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T131947Z-2c8882",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T131947Z-2c8882.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132018Z-e6c724",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132018Z-e6c724.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132049Z-68d9bc",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132049Z-68d9bc.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132119Z-e9ffa6",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132119Z-e9ffa6.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132150Z-efe02e",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132150Z-efe02e.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132220Z-3ab250",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132220Z-3ab250.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132251Z-138c7a",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132251Z-138c7a.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132321Z-429b9b",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132321Z-429b9b.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132351Z-59e234",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132351Z-59e234.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132422Z-1c0fc8",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132422Z-1c0fc8.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132452Z-183d10",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132452Z-183d10.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132522Z-16601f",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132522Z-16601f.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132553Z-2fe98c",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132553Z-2fe98c.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132623Z-dd3f4b",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132623Z-dd3f4b.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132654Z-b47180",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132654Z-b47180.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132724Z-5b9b4b",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132724Z-5b9b4b.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132754Z-17d7a9",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132754Z-17d7a9.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132825Z-358f1b",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132825Z-358f1b.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132855Z-cfd3d4",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132855Z-cfd3d4.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132926Z-e9d697",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132926Z-e9d697.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T132956Z-034e28",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T132956Z-034e28.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133026Z-cd1acd",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133026Z-cd1acd.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133057Z-2e65df",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133057Z-2e65df.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133128Z-5f07d3",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133128Z-5f07d3.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133158Z-75ca3f",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133158Z-75ca3f.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133211Z-b3909f",
+      "probe": "check-before-second-burn",
+      "file": "results/cloud/2026-12-01/check-before-second-burn-20261201T133211Z-b3909f.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/lab/d1/write?rows=1": {
+            "outcome": "http200",
+            "error": null
+          },
+          "/lab/d1/virtual?rows=1": {
+            "outcome": "app_error",
+            "error": "D1_ERROR: Your account has exceeded D1's free tier daily row read limit. Upgrade to a paid plan or wait until tomorrow (midnight UTC) to continue. See https://developers.cloudflare.com/d1/platform/limits/ for more details."
+          },
+          "/lab/kv/write?n=1&prefix=sb": {
+            "outcome": "app_error",
+            "error": "KV put() limit exceeded for the day."
+          },
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133212Z-3b9f56",
+      "probe": "requests-daily",
+      "file": "results/cloud/2026-12-01/requests-daily-20261201T133212Z-3b9f56.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "documented_limit": 100000,
+        "sent": 100000,
+        "totals": {
+          "http200": 100000
+        },
+        "firstLimited": null,
+        "seconds": 400,
+        "note": "ok_before counts only this run. Earlier requests that UTC day (probes, cron runs) come from scripts/analytics.mjs."
+      }
+    },
+    {
+      "run_id": "20261201T133228Z-e8573b",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133228Z-e8573b.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133259Z-925933",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133259Z-925933.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133329Z-37a086",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133329Z-37a086.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133400Z-ece4df",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133400Z-ece4df.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133430Z-ce6092",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133430Z-ce6092.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133500Z-98bdbf",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133500Z-98bdbf.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133531Z-feca34",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133531Z-feca34.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133601Z-b7414d",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133601Z-b7414d.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133632Z-fc86b0",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133632Z-fc86b0.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133702Z-250200",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133702Z-250200.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133733Z-b3a028",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133733Z-b3a028.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133803Z-7dda4f",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133803Z-7dda4f.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133833Z-db5dab",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133833Z-db5dab.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133904Z-91054c",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133904Z-91054c.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T133934Z-60a373",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T133934Z-60a373.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134005Z-530bbe",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134005Z-530bbe.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134035Z-0b3747",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134035Z-0b3747.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134106Z-837652",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134106Z-837652.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134136Z-d80e9c",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134136Z-d80e9c.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134206Z-7e1854",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134206Z-7e1854.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134237Z-37737c",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134237Z-37737c.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134307Z-28308f",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134307Z-28308f.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134337Z-4fb443",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134337Z-4fb443.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134407Z-85e9b4",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134407Z-85e9b4.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134438Z-f9bb4e",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134438Z-f9bb4e.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134508Z-4db5d8",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134508Z-4db5d8.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134539Z-6d881b",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134539Z-6d881b.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134609Z-8284d6",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134609Z-8284d6.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134639Z-468987",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134639Z-468987.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134710Z-b701db",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134710Z-b701db.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134740Z-2656d4",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134740Z-2656d4.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134810Z-ec5a3c",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134810Z-ec5a3c.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134841Z-02a586",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134841Z-02a586.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
+    },
+    {
+      "run_id": "20261201T134912Z-a91a71",
+      "probe": "check-block-watch",
+      "file": "results/cloud/2026-12-01/check-block-watch-20261201T134912Z-a91a71.jsonl",
+      "code_hash": "2f5b03fb3ee47f79",
+      "complete": true,
+      "summary": {
+        "results": {
+          "/healthz": {
+            "outcome": "http200",
+            "error": null
+          }
+        }
+      }
     }
   ]
 }
