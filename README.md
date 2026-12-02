@@ -89,6 +89,15 @@ The write-up of the 2026-12-01 run is [Cloudflare Workers Free Plan Limits, Meas
 
 Every run writes `results/<local|cloud>/<UTC day>/<probe>-<run id>.jsonl`. Each line carries the schema version, run id, probe, mode and a hash of the code and inputs (`results/schema.json`). `npm run summarize -- --mode cloud` checks every line, refuses runs made with different code, joins the ladder runs with the tail events, and writes `summary.md`.
 
+## Known gaps in the 2026-12-01 run
+
+- **The 00:00 UTC reset was not observed directly.** The overnight script started its reset watch (`probe-requests-daily.mjs --watch`) and the after-reset check at 23:52 UTC, but both exited at once: `config()` refuses cloud runs when `results/cloud/preflight.json` is older than 12 hours, and the night script did not re-run `preflight.mjs` first. See `results/logs/night.log`. What we have instead: Shelf's cron runs failed on the D1 read refusal every 15 minutes up to 23:45:58 UTC and succeeded from 00:00:58 UTC (`results/cloud/2026-12-01/analytics-around-reset.json`), and a check at 01:15 UTC on 2026-12-02 found KV writes, reads and lists and D1 reads and writes all working (`results/cloud/2026-12-02/check-morning-*.jsonl`). If you schedule a long run, call `scripts/preflight.mjs` again before each late step.
+- **The request limit never triggered.** 225,027 requests on the account that day (Cloudflare's count) and no Error 1027, so there was no request block or reset to observe, and fail open versus fail closed (route settings on a zone) was not tested.
+- **Some checks are only in the logs.** The second Worker's static asset and dynamic route were checked with `curl` at 23:52 UTC; those results are in `results/logs/night.log`, not in a JSONL run file.
+- **`wrangler tail` dropped events** above roughly one request a second, so CPU numbers for the fast ladders come from 38% to 44% of the requests.
+
+`results/logs/` holds the runner's console logs, with the VM address, account id and workers.dev subdomain replaced by placeholders.
+
 ## Versions
 
 wrangler 4.163.0, workerd 1.20261116.1, Node 22 or later. Limits checked against Cloudflare's documentation on 2026-12-01.

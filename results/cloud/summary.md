@@ -1,6 +1,6 @@
 # Results (cloud)
 
-Code: 2f5b03fb3ee47f79, 90689404876c608c, 8d50b8012da406b9, 1fe9693acfdde33f. Runs: 275. Generated 2026-12-01T13:49:24.005Z.
+Code: 2f5b03fb3ee47f79, 90689404876c608c, 8d50b8012da406b9, 1fe9693acfdde33f. Runs: 423. Generated 2026-12-02T01:16:16.564Z.
 
 ## ladder-cpu (20261201T094946Z-79d8af)
 
@@ -1862,10 +1862,10 @@ File: `results/cloud/2026-12-01/requests-daily-20261201T114918Z-5c1a45.jsonl`
 
 ## requests-watch (20261201T115721Z-f0b097)
 
-File: `results/cloud/2026-12-01/requests-watch-20261201T115721Z-f0b097.jsonl` (INCOMPLETE: no run_end)
+File: `results/cloud/2026-12-01/requests-watch-20261201T115721Z-f0b097.jsonl`
 
 ```json
-null
+{}
 ```
 
 ## check-block-watch (20261201T120341Z-78c90f)
@@ -5066,6 +5066,2250 @@ File: `results/cloud/2026-12-01/check-block-watch-20261201T134912Z-a91a71.jsonl`
 ```json
 {
   "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T134942Z-666ccb)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T134942Z-666ccb.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135012Z-b1397b)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135012Z-b1397b.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135043Z-597a8e)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135043Z-597a8e.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135113Z-6e5cda)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135113Z-6e5cda.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135144Z-609938)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135144Z-609938.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135214Z-292e0b)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135214Z-292e0b.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135245Z-4eb556)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135245Z-4eb556.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135315Z-f95640)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135315Z-f95640.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135346Z-10d4b5)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135346Z-10d4b5.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135416Z-77d0a2)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135416Z-77d0a2.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135446Z-ebfdba)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135446Z-ebfdba.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135517Z-4bdbb3)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135517Z-4bdbb3.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135547Z-c29e5f)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135547Z-c29e5f.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135617Z-0df7dd)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135617Z-0df7dd.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135648Z-1c1522)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135648Z-1c1522.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135718Z-74f182)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135718Z-74f182.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135748Z-771da7)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135748Z-771da7.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135819Z-4b922a)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135819Z-4b922a.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135849Z-00a494)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135849Z-00a494.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135919Z-7d01f6)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135919Z-7d01f6.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T135950Z-9d6f35)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T135950Z-9d6f35.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140020Z-5e4736)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140020Z-5e4736.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140051Z-6e0336)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140051Z-6e0336.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140121Z-a95731)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140121Z-a95731.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140151Z-53b3b8)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140151Z-53b3b8.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140222Z-2f1bb0)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140222Z-2f1bb0.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140252Z-be6859)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140252Z-be6859.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140323Z-fd3bf0)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140323Z-fd3bf0.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140353Z-2cf2ef)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140353Z-2cf2ef.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140424Z-23efa5)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140424Z-23efa5.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140454Z-91ad51)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140454Z-91ad51.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140524Z-4265dc)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140524Z-4265dc.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140555Z-fe7012)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140555Z-fe7012.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140625Z-151fcb)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140625Z-151fcb.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140655Z-9dbf2d)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140655Z-9dbf2d.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140726Z-61b80d)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140726Z-61b80d.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140756Z-ea7023)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140756Z-ea7023.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140826Z-e207c0)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140826Z-e207c0.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140856Z-d1e817)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140856Z-d1e817.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140927Z-069202)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140927Z-069202.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T140957Z-146da6)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T140957Z-146da6.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141027Z-879eed)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141027Z-879eed.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141057Z-c99f3b)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141057Z-c99f3b.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141128Z-fe3a65)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141128Z-fe3a65.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141158Z-fceb87)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141158Z-fceb87.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141228Z-30cf24)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141228Z-30cf24.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141259Z-21d11b)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141259Z-21d11b.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141329Z-57b0ed)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141329Z-57b0ed.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141359Z-a4330e)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141359Z-a4330e.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141430Z-8cc7f0)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141430Z-8cc7f0.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141500Z-fd7a48)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141500Z-fd7a48.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141530Z-097d14)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141530Z-097d14.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141601Z-b1e1f3)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141601Z-b1e1f3.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141631Z-6237bd)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141631Z-6237bd.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141702Z-5cbd24)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141702Z-5cbd24.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141732Z-9b9a2a)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141732Z-9b9a2a.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141803Z-6cddc8)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141803Z-6cddc8.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141833Z-e761a3)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141833Z-e761a3.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141903Z-024041)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141903Z-024041.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T141934Z-0393f8)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T141934Z-0393f8.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142004Z-31254f)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142004Z-31254f.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142035Z-d0453e)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142035Z-d0453e.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142105Z-e35026)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142105Z-e35026.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142135Z-652494)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142135Z-652494.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142206Z-75d4ad)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142206Z-75d4ad.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142236Z-48fff8)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142236Z-48fff8.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142306Z-814540)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142306Z-814540.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142337Z-d335a3)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142337Z-d335a3.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142407Z-bbb45e)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142407Z-bbb45e.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142437Z-7198d1)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142437Z-7198d1.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142508Z-7cc6c6)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142508Z-7cc6c6.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142538Z-01864a)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142538Z-01864a.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142608Z-2b7c35)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142608Z-2b7c35.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142639Z-0a6e88)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142639Z-0a6e88.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142709Z-4ec1ea)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142709Z-4ec1ea.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142740Z-26da28)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142740Z-26da28.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142810Z-ecf025)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142810Z-ecf025.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142841Z-808ab0)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142841Z-808ab0.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142911Z-bab5ef)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142911Z-bab5ef.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T142941Z-19425a)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T142941Z-19425a.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143012Z-7a8c04)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143012Z-7a8c04.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143042Z-97941c)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143042Z-97941c.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143113Z-306143)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143113Z-306143.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143143Z-590ca9)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143143Z-590ca9.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143214Z-e88a13)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143214Z-e88a13.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143244Z-905930)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143244Z-905930.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143315Z-da2986)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143315Z-da2986.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143345Z-62b356)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143345Z-62b356.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143415Z-080eaa)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143415Z-080eaa.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143446Z-b675db)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143446Z-b675db.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143516Z-6da0df)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143516Z-6da0df.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143547Z-1161b2)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143547Z-1161b2.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143617Z-e5157c)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143617Z-e5157c.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143648Z-e07d93)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143648Z-e07d93.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143718Z-372e6f)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143718Z-372e6f.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143749Z-edac49)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143749Z-edac49.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143819Z-6d5957)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143819Z-6d5957.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143849Z-1d3512)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143849Z-1d3512.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143920Z-f18fd6)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143920Z-f18fd6.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T143950Z-0f32fa)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T143950Z-0f32fa.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144020Z-01d55c)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144020Z-01d55c.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144051Z-70780f)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144051Z-70780f.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144121Z-3b3ac6)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144121Z-3b3ac6.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144152Z-0497e6)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144152Z-0497e6.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144222Z-92a453)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144222Z-92a453.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144252Z-5ef388)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144252Z-5ef388.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144322Z-af4fe9)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144322Z-af4fe9.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144353Z-387ee2)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144353Z-387ee2.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144423Z-a94198)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144423Z-a94198.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144453Z-25c0b7)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144453Z-25c0b7.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144524Z-5c89bb)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144524Z-5c89bb.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144554Z-3a99c2)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144554Z-3a99c2.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144624Z-a9f444)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144624Z-a9f444.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144655Z-cebf44)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144655Z-cebf44.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144725Z-1d3d16)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144725Z-1d3d16.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144755Z-a35f22)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144755Z-a35f22.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144826Z-c43a02)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144826Z-c43a02.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144856Z-0ac8c4)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144856Z-0ac8c4.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144927Z-acce32)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144927Z-acce32.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T144957Z-bab502)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T144957Z-bab502.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145027Z-29f13c)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145027Z-29f13c.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145058Z-0d85c4)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145058Z-0d85c4.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145128Z-65b022)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145128Z-65b022.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145159Z-597180)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145159Z-597180.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145229Z-776c43)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145229Z-776c43.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145259Z-e0b966)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145259Z-e0b966.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145330Z-d87a13)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145330Z-d87a13.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145400Z-119bb1)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145400Z-119bb1.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145431Z-80a584)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145431Z-80a584.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145501Z-08078b)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145501Z-08078b.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145532Z-a9c104)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145532Z-a9c104.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145602Z-f65cdd)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145602Z-f65cdd.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145633Z-ef5183)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145633Z-ef5183.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145703Z-bf7b2a)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145703Z-bf7b2a.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145733Z-18ad6d)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145733Z-18ad6d.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145803Z-338abc)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145803Z-338abc.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145834Z-f1510c)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145834Z-f1510c.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145904Z-9cc735)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145904Z-9cc735.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T145934Z-ca6ee2)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T145934Z-ca6ee2.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T150005Z-b3a2b1)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T150005Z-b3a2b1.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T150035Z-82cffc)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T150035Z-82cffc.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T150106Z-3ee669)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T150106Z-3ee669.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T150136Z-df3a6a)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T150136Z-df3a6a.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T150207Z-9ec84c)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T150207Z-9ec84c.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T150237Z-7d2d5b)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T150237Z-7d2d5b.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T150308Z-db2c6e)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T150308Z-db2c6e.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-block-watch (20261201T150338Z-28653f)
+
+File: `results/cloud/2026-12-01/check-block-watch-20261201T150338Z-28653f.jsonl`
+
+```json
+{
+  "results": {
+    "/healthz": {
+      "outcome": "http200",
+      "error": null
+    }
+  }
+}
+```
+
+## check-morning (20261202T011529Z-30996b)
+
+File: `results/cloud/2026-12-02/check-morning-20261202T011529Z-30996b.jsonl`
+
+```json
+{
+  "results": {
+    "/lab/kv/write?n=1&prefix=morning": {
+      "outcome": "http200",
+      "error": null
+    },
+    "/lab/kv/read?n=1&prefix=w0": {
+      "outcome": "http200",
+      "error": null
+    },
+    "/lab/kv/list?n=1&prefix=w0": {
+      "outcome": "http200",
+      "error": null
+    },
+    "/lab/d1/virtual?rows=1": {
+      "outcome": "http200",
+      "error": null
+    },
+    "/lab/d1/write?rows=1": {
+      "outcome": "http200",
+      "error": null
+    },
+    "/api/bookmarks": {
+      "outcome": "http200",
+      "error": null
+    },
     "/healthz": {
       "outcome": "http200",
       "error": null

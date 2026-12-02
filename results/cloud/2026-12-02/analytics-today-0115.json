@@ -1,0 +1,193 @@
+{
+  "window": {
+    "from": "2026-12-02T00:00:00Z",
+    "to": "2026-12-02T01:15:30Z"
+  },
+  "fetched_at": "2026-12-02T01:15:30.528Z",
+  "datasets": {
+    "workers": {
+      "rows": [
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-02T00:00:00Z",
+            "scriptName": "wfpl-shelf",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 3970,
+            "cpuTimeP90": 5031,
+            "cpuTimeP99": 5031,
+            "cpuTimeP999": 5031
+          },
+          "sum": {
+            "cpuTimeUs": 16976,
+            "errors": 0,
+            "requests": 4,
+            "subrequests": 12
+          }
+        },
+        {
+          "dimensions": {
+            "datetimeHour": "2026-12-02T01:00:00Z",
+            "scriptName": "wfpl-shelf",
+            "status": "success"
+          },
+          "quantiles": {
+            "cpuTimeP50": 7054,
+            "cpuTimeP90": 7054,
+            "cpuTimeP99": 7054,
+            "cpuTimeP999": 7054
+          },
+          "sum": {
+            "cpuTimeUs": 7054,
+            "errors": 0,
+            "requests": 1,
+            "subrequests": 3
+          }
+        }
+      ]
+    },
+    "scheduled": {
+      "rows": [
+        {
+          "cpuTimeUs": 3757,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-02T00:15:58Z",
+          "scheduledDatetime": "2026-12-02T00:15:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "success"
+        },
+        {
+          "cpuTimeUs": 4218,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-02T00:30:58Z",
+          "scheduledDatetime": "2026-12-02T00:30:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "success"
+        },
+        {
+          "cpuTimeUs": 7054,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-02T01:00:58Z",
+          "scheduledDatetime": "2026-12-02T01:00:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "success"
+        },
+        {
+          "cpuTimeUs": 3970,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-02T00:45:58Z",
+          "scheduledDatetime": "2026-12-02T00:45:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "success"
+        },
+        {
+          "cpuTimeUs": 5031,
+          "cron": "*/15 * * * *",
+          "datetime": "2026-12-02T00:00:58Z",
+          "scheduledDatetime": "2026-12-02T00:00:58Z",
+          "scriptName": "wfpl-shelf",
+          "status": "success"
+        }
+      ]
+    },
+    "d1": {
+      "rows": [
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "datetimeHour": "2026-12-02T00:00:00Z"
+          },
+          "sum": {
+            "readQueries": 4,
+            "rowsRead": 24,
+            "rowsWritten": 24,
+            "writeQueries": 12
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "datetimeHour": "2026-12-02T01:00:00Z"
+          },
+          "sum": {
+            "readQueries": 1,
+            "rowsRead": 6,
+            "rowsWritten": 6,
+            "writeQueries": 3
+          }
+        }
+      ]
+    },
+    "d1Queries": {
+      "rows": [
+        {
+          "count": 20,
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7"
+          },
+          "sum": {
+            "rowsRead": 30,
+            "rowsWritten": 30
+          }
+        }
+      ]
+    },
+    "d1Storage": {
+      "rows": [
+        {
+          "dimensions": {
+            "databaseId": "fd5862ca-7aeb-402f-ac78-c263b11602c7",
+            "date": "2026-12-02"
+          },
+          "max": {
+            "databaseSizeBytes": 2330624
+          }
+        },
+        {
+          "dimensions": {
+            "databaseId": "7a0b43f7-35d2-451d-8532-c09161fa9e58",
+            "date": "2026-12-02"
+          },
+          "max": {
+            "databaseSizeBytes": 495128580
+          }
+        }
+      ]
+    },
+    "kv": {
+      "rows": [
+        {
+          "dimensions": {
+            "actionType": "read",
+            "datetimeHour": "2026-12-02T00:00:00Z",
+            "namespaceId": "a45068684c8046a4910ffbc96dc4601c"
+          },
+          "sum": {
+            "requests": 4
+          }
+        },
+        {
+          "dimensions": {
+            "actionType": "read",
+            "datetimeHour": "2026-12-02T01:00:00Z",
+            "namespaceId": "a45068684c8046a4910ffbc96dc4601c"
+          },
+          "sum": {
+            "requests": 1
+          }
+        }
+      ]
+    }
+  },
+  "totals": {
+    "workers_requests": 5,
+    "workers_errors": 0,
+    "scheduled_invocations": 5,
+    "d1_rows_read": 30,
+    "d1_rows_written": 30,
+    "kv_by_action": {
+      "read": 5
+    }
+  }
+}

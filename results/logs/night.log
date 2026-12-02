@@ -1,0 +1,104 @@
+== 11:38:11 preflight
+== 11:38:14 analytics pre-burn
+Workers requests         4,880 / 100,000  4.9%
+D1 rows read        18,039,384 / 5,000,000  360.8%
+D1 rows written        190,557 / 100,000  190.6%
+KV list                  4,063
+KV read                210,046
+KV write                 6,602
+== 11:38:16 memory past 128 MB after 10 idle minutes
+160 {"http200":1}
+200 {"http200":1}
+256 {"cf1102":1}
+320 {"cf1102":1}
+400 {"cf1102":1}
+512 {"cf1102":1}
+wrote results/cloud/2026-12-01/ladder-memory-20261201T114827Z-15c018.jsonl
+== 11:49:17 late check: are the KV and D1 allowances still used up?
+wrote results/cloud/2026-12-01/check-late-20261201T114917Z-38cb2b.jsonl
+{
+  "/lab/kv/write?n=1&prefix=late": {
+    "outcome": "app_error",
+    "error": "KV put() limit exceeded for the day."
+  },
+  "/lab/kv/read?n=1&prefix=w0": {
+    "outcome": "app_error",
+    "error": "KV get() limit exceeded for the day."
+  },
+  "/lab/kv/list?n=1&prefix=w0": {
+    "outcome": "app_error",
+    "error": "KV list() limit exceeded for the day."
+  },
+  "/lab/d1/write?rows=1": {
+    "outcome": "http200",
+    "error": null
+  },
+  "/lab/d1/virtual?rows=1": {
+    "outcome": "app_error",
+    "error": "D1_ERROR: Your account has exceeded D1's free tier daily row read limit. Upgrade to a paid plan or wait until tomorrow (midnight UTC) to continue. See https://developers.cloudflare.com/d1/platform/limits/ for more details."
+  },
+  "/api/bookmarks": {
+    "outcome": "cf1101",
+    "error": null
+  }
+}
+== 11:49:18 burn
+wrote results/cloud/2026-12-01/requests-daily-20261201T114918Z-5c1a45.jsonl
+{
+  "documented_limit": 100000,
+  "sent": 120000,
+  "totals": {
+    "http200": 120000
+  },
+  "firstLimited": null,
+  "seconds": 480,
+  "note": "ok_before counts only this run. Earlier requests that UTC day (probes, cron runs) come from scripts/analytics.mjs."
+}
+== 11:57:18 analytics post-burn
+Workers requests       116,724 / 100,000  116.7%
+D1 rows read        18,039,389 / 5,000,000  360.8%
+D1 rows written        190,558 / 100,000  190.6%
+KV list                  4,063
+KV read                210,047
+KV write                 6,602
+== 11:57:20 slow watch until 23:50 UTC
+2026-12-01T11:57:21.262Z http200
+wrote results/cloud/2026-12-01/requests-watch-20261201T115721Z-f0b097.jsonl
+== 23:52:45 second worker during the block
+200 https://wfpl-second.<subdomain>.workers.dev/
+200 https://wfpl-second.<subdomain>.workers.dev/dynamic
+== 23:52:46 reset watch 23:50-00:20 UTC
+    at assertPreflight (file:///srv/wfpl/scripts/lib.mjs:58:37)
+    at config (file:///srv/wfpl/scripts/lib.mjs:40:25)
+    at file:///srv/wfpl/scripts/probe-requests-daily.mjs:15:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.23.0
+== 23:52:46 after reset: second worker
+200 https://wfpl-second.<subdomain>.workers.dev/
+200 https://wfpl-second.<subdomain>.workers.dev/dynamic
+== 23:52:46 after reset: KV and D1
+file:///srv/wfpl/scripts/lib.mjs:58
+  if (!(age < 12 * 3600_000)) throw new Error("preflight is older than 12 hours; run scripts/preflight.mjs again");
+                                    ^
+
+Error: preflight is older than 12 hours; run scripts/preflight.mjs again
+    at assertPreflight (file:///srv/wfpl/scripts/lib.mjs:58:37)
+    at config (file:///srv/wfpl/scripts/lib.mjs:40:25)
+    at file:///srv/wfpl/scripts/probe-check.mjs:8:13
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.23.0
+== 23:52:46 analytics for 2026-12-01
+wrote /srv/wfpl/results/cloud/2026-12-01/analytics-day1.json
+Workers requests       225,027 / 100,000  225.0%
+D1 rows read        18,039,537 / 5,000,000  360.8%
+D1 rows written        190,560 / 100,000  190.6%
+KV read                210,095
+KV list                  4,063
+KV write                 6,602
+== 23:52:48 NIGHT DONE

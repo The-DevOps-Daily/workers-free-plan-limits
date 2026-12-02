@@ -1,0 +1,12 @@
+{"mib":1,"dry":{"code":0,"total_upload":"1024.15 KiB","gzip":"771.43 KiB"},"deploy":{"code":0,"startup":null,"error":null}}
+{"mib":16,"dry":{"code":0,"total_upload":"16384.15 KiB","gzip":"12340.17 KiB"},"deploy":{"code":0,"startup":null,"error":null}}
+{"mib":20,"dry":{"code":0,"total_upload":"20480.15 KiB","gzip":"15425.27 KiB"},"deploy":{"code":1,"startup":null,"error":"10021"}}
+{"mib":24,"dry":{"code":0,"total_upload":"24576.15 KiB","gzip":"18510.20 KiB"},"deploy":{"code":1,"startup":null,"error":"10021"}}
+{"mib":32,"dry":{"code":0,"total_upload":"32768.15 KiB","gzip":"24680.23 KiB"},"deploy":{"code":1,"startup":null,"error":"10021"}}
+{"mib":32,"dry":{"code":0,"total_upload":"32768.12 KiB","gzip":"24680.17 KiB"},"deploy":{"code":0,"startup":null,"error":null}}
+{"mib":48,"dry":{"code":0,"total_upload":"49152.12 KiB","gzip":"37020.30 KiB"},"deploy":{"code":0,"startup":null,"error":null}}
+{"mib":63,"dry":{"code":0,"total_upload":"64512.12 KiB","gzip":"48588.93 KiB"},"deploy":{"code":0,"startup":null,"error":null}}
+{"mib":65,"dry":{"code":0,"total_upload":"66560.12 KiB","gzip":"50131.53 KiB"},"deploy":{"code":1,"startup":null,"error":"10027"}}
+{"probe_worker_crons":4,"account_total":5,"code":0,"error_code":null}
+{"probe_worker_crons":5,"account_total":6,"code":1,"error_code":"10072"}
+SIZE-CRON-DONE

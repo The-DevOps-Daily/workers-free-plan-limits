@@ -1,0 +1,340 @@
+== 09:57:38 idle 10 min before the subrequest re-run
+== 10:07:48 subrequests
+fetch:49 {"completed":49,"error":null,"target_hits":49,"outcome":"http200"}
+fetch:50 {"completed":50,"error":null,"target_hits":50,"outcome":"http200"}
+fetch:51 {"completed":50,"error":"Too many subrequests by single Worker invocation. To configure this limit, refer to https://developers.cloudflare.com/workers/wrangler/configuration/#limits","target_hits":50,"outcome":"app_error"}
+fetch:60 {"completed":50,"error":"Too many subrequests by single Worker invocation. To configure this limit, refer to https://developers.cloudflare.com/workers/wrangler/configuration/#limits","target_hits":50,"outcome":"app_error"}
+d1:49 {"completed":49,"error":null,"target_hits":0,"outcome":"http200"}
+d1:50 {"completed":50,"error":null,"target_hits":0,"outcome":"http200"}
+d1:51 {"completed":51,"error":null,"target_hits":0,"outcome":"http200"}
+d1batch:20 {"completed":20,"error":null,"target_hits":0,"outcome":"http200"}
+fetch:40,d1:20 {"completed":60,"error":null,"target_hits":40,"outcome":"http200"}
+d1:40,fetch:20 {"completed":60,"error":null,"target_hits":20,"outcome":"http200"}
+kv:999 {"completed":999,"error":null,"target_hits":0,"outcome":"http200"}
+kv:1000 {"completed":1000,"error":null,"target_hits":0,"outcome":"http200"}
+kv:1001 {"completed":1000,"error":"Too many API requests by single Worker invocation. To configure this limit, refer to https://developers.cloudflare.com/workers/wrangler/configuration/#limits","target_hits":0,"outcome":"app_error"}
+kvbulk:60 {"completed":60,"error":null,"target_hits":0,"outcome":"http200"}
+cache:49 {"completed":49,"error":null,"target_hits":0,"outcome":"http200"}
+cache:50 {"completed":50,"error":null,"target_hits":0,"outcome":"http200"}
+cache:51 {"completed":50,"error":"Too many subrequests by single Worker invocation. To configure this limit, refer to https://developers.cloudflare.com/workers/wrangler/configuration/#limits","target_hits":0,"outcome":"app_error"}
+fetch:25@1 {"completed":25,"error":null,"target_hits":50,"outcome":"http200"}
+fetch:26@1 {"completed":25,"error":"Too many subrequests by single Worker invocation. To configure this limit, refer to https://developers.cloudflare.com/workers/wrangler/configuration/#limits","target_hits":50,"outcome":"app_error"}
+fetch:5@9 {"completed":5,"error":null,"target_hits":50,"outcome":"http200"}
+== 10:11:04 node scripts/analytics.mjs --today
+wrote /srv/wfpl/results/cloud/2026-12-01/analytics-today-1011.json
+Workers requests           824 / 100,000  0.8%
+D1 rows read                21 / 5,000,000  0.0%
+D1 rows written             35 / 100,000  0.0%
+== 10:11:06 node scripts/probe-kv-daily.mjs --what same-key
+wrote results/cloud/2026-12-01/kv-same-key-20261201T101106Z-2285df.jsonl
+{
+  "results": [
+    {
+      "completed": 5,
+      "error": null
+    },
+    {
+      "completed": 5,
+      "error": null
+    },
+    {
+      "completed": 1,
+      "error": "KV PUT failed: 429 Too Many Requests"
+    },
+    {
+      "completed": 0,
+      "error": "KV PUT failed: 429 Too Many Requests"
+    },
+    {
+      "completed": 0,
+      "error": "KV PUT failed: 429 Too Many Requests"
+    }
+  ]
+}
+== 10:11:08 node scripts/probe-kv-daily.mjs --what writes
+10 calls, 1000 operations, 1000 keys
+20 calls, 2000 operations, 2000 keys
+30 calls, 3000 operations, 3000 keys
+40 calls, 4000 operations, 4000 keys
+50 calls, 5000 operations, 5000 keys
+60 calls, 6000 operations, 6000 keys
+70 calls, 6700 operations, 6700 keys
+wrote results/cloud/2026-12-01/kv-writes-20261201T101108Z-d09f10.jsonl
+{
+  "documented_limit": 1000,
+  "this_run_keys": 6700,
+  "this_run_operations": 6700,
+  "calls": 72,
+  "bulkPhase": null,
+  "firstError": {
+    "keys": 6700,
+    "ops": 6700,
+    "calls": 68,
+    "bulk": false,
+    "ts": "2026-12-01T10:18:42.967Z",
+    "outcome": "app_error",
+    "error": {
+      "name": "Error",
+      "message": "KV put() limit exceeded for the day."
+    },
+    "body_head": null
+  },
+  "note": "Counts only this run; add earlier usage from scripts/analytics.mjs before comparing with the limit."
+}
+== 10:18:44 node scripts/probe-kv-daily.mjs --what lists
+10 calls, 1000 operations, 0 keys
+20 calls, 2000 operations, 0 keys
+30 calls, 3000 operations, 0 keys
+== 10:19:12 node scripts/probe-kv-daily.mjs --what reads
+10 calls, 100 operations, 10000 keys
+20 calls, 200 operations, 20000 keys
+30 calls, 300 operations, 30000 keys
+40 calls, 400 operations, 40000 keys
+50 calls, 500 operations, 50000 keys
+60 calls, 600 operations, 60000 keys
+70 calls, 700 operations, 70000 keys
+80 calls, 800 operations, 80000 keys
+90 calls, 900 operations, 90000 keys
+100 calls, 1000 operations, 100000 keys
+110 calls, 1100 operations, 110000 keys
+120 calls, 1200 operations, 120000 keys
+130 calls, 1300 operations, 130000 keys
+140 calls, 1400 operations, 140000 keys
+150 calls, 1500 operations, 150000 keys
+160 calls, 11500 operations, 160000 keys
+170 calls, 21500 operations, 170000 keys
+wrote results/cloud/2026-12-01/kv-reads-20261201T101912Z-3adc0e.jsonl
+{
+  "documented_limit": 100000,
+  "this_run_keys": 171000,
+  "this_run_operations": 22500,
+  "calls": 176,
+  "bulkPhase": {
+    "keys": 150000,
+    "ops": 1500,
+    "refused": false
+  },
+  "firstError": {
+    "keys": 171000,
+    "ops": 22500,
+    "calls": 172,
+    "bulk": false,
+    "ts": "2026-12-01T10:24:00.815Z",
+    "outcome": "cf1102",
+    "error": null,
+    "body_head": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!"
+  },
+  "note": "Counts only this run; add earlier usage from scripts/analytics.mjs before comparing with the limit."
+}
+== 10:24:03 node scripts/analytics.mjs --today
+wrote /srv/wfpl/results/cloud/2026-12-01/analytics-today-1024.json
+Workers requests         1,129 / 100,000  1.1%
+D1 rows read                23 / 5,000,000  0.0%
+D1 rows written             37 / 100,000  0.0%
+== 10:24:06 node scripts/probe-d1-daily.mjs --what index
+wrote results/cloud/2026-12-01/d1-index-20261201T102406Z-fb1154.jsonl
+{
+  "rows": 1000,
+  "rowsWrittenPlain": 1000,
+  "rowsWrittenIndexed": 2000
+}
+== 10:24:07 node scripts/probe-d1-daily.mjs --what virtual
+wrote results/cloud/2026-12-01/d1-virtual-20261201T102407Z-d97781.jsonl
+{
+  "cteRows": 100000,
+  "cteRowsRead": 100001,
+  "labRowsScanRowsRead": 1000
+}
+== 10:24:08 node scripts/probe-d1-storage.mjs
+  "sizeAfter": 495128576,
+  "firstError": {
+    "size_before": 495128576,
+    "calls": 27,
+    "outcome": "app_error",
+    "error": {
+      "name": "Error",
+      "message": "D1_ERROR: Exceeded maximum DB size"
+    },
+    "body_head": null
+  },
+  "after": {
+    "ok": true,
+    "route": "d1/storage-check",
+    "select": {
+      "ok": true,
+      "sizeAfter": 495128576,
+      "results": [
+        {
+          "n": 260
+        }
+      ]
+    },
+    "insertSmall": {
+      "ok": true,
+      "sizeAfter": 495128576,
+      "results": []
+    },
+    "deleteOne": {
+      "ok": true,
+      "sizeAfter": 495128576,
+      "results": []
+    },
+    "d1": {
+      "queries": 3,
+      "rowsRead": 262,
+      "rowsWritten": 2
+    }
+  }
+}
+== 10:24:23 node scripts/probe-d1-daily.mjs --what seed --rows 50000
+wrote results/cloud/2026-12-01/d1-seed-20261201T102424Z-13244f.jsonl
+{
+  "written": 50000
+}
+== 10:24:24 node scripts/analytics.mjs --today
+wrote /srv/wfpl/results/cloud/2026-12-01/analytics-today-1024.json
+Workers requests         1,132 / 100,000  1.1%
+D1 rows read                23 / 5,000,000  0.0%
+D1 rows written             37 / 100,000  0.0%
+== 10:24:26 node scripts/probe-d1-daily.mjs --what reads
+10 calls, 4,539,089 rows read by this run
+20 calls, 5,100,100 rows read by this run
+30 calls, 5,610,110 rows read by this run
+40 calls, 6,120,120 rows read by this run
+50 calls, 6,630,130 rows read by this run
+60 calls, 7,140,140 rows read by this run
+70 calls, 7,650,150 rows read by this run
+80 calls, 8,160,160 rows read by this run
+90 calls, 8,670,170 rows read by this run
+100 calls, 9,180,180 rows read by this run
+110 calls, 9,690,190 rows read by this run
+120 calls, 10,200,200 rows read by this run
+130 calls, 10,710,210 rows read by this run
+140 calls, 11,220,220 rows read by this run
+150 calls, 11,730,230 rows read by this run
+160 calls, 12,240,240 rows read by this run
+170 calls, 12,750,250 rows read by this run
+180 calls, 13,260,260 rows read by this run
+190 calls, 13,770,270 rows read by this run
+200 calls, 14,280,280 rows read by this run
+210 calls, 14,790,290 rows read by this run
+220 calls, 15,300,300 rows read by this run
+230 calls, 15,810,310 rows read by this run
+240 calls, 16,320,320 rows read by this run
+250 calls, 16,830,330 rows read by this run
+260 calls, 17,340,340 rows read by this run
+== 10:25:38 node scripts/probe-d1-daily.mjs --what writes
+20 calls, 92,000 rows written by this run
+30 calls, 98,400 rows written by this run
+40 calls, 99,400 rows written by this run
+50 calls, 100,400 rows written by this run
+60 calls, 101,400 rows written by this run
+70 calls, 102,400 rows written by this run
+80 calls, 103,400 rows written by this run
+90 calls, 104,400 rows written by this run
+100 calls, 105,400 rows written by this run
+110 calls, 106,400 rows written by this run
+120 calls, 107,400 rows written by this run
+130 calls, 108,400 rows written by this run
+140 calls, 109,400 rows written by this run
+150 calls, 110,400 rows written by this run
+160 calls, 111,400 rows written by this run
+170 calls, 112,400 rows written by this run
+180 calls, 113,400 rows written by this run
+190 calls, 114,400 rows written by this run
+200 calls, 115,400 rows written by this run
+210 calls, 116,400 rows written by this run
+220 calls, 117,400 rows written by this run
+230 calls, 118,400 rows written by this run
+240 calls, 119,400 rows written by this run
+250 calls, 120,400 rows written by this run
+260 calls, 121,400 rows written by this run
+270 calls, 122,400 rows written by this run
+280 calls, 123,400 rows written by this run
+290 calls, 124,400 rows written by this run
+300 calls, 125,400 rows written by this run
+310 calls, 126,400 rows written by this run
+320 calls, 127,400 rows written by this run
+330 calls, 128,400 rows written by this run
+340 calls, 129,400 rows written by this run
+350 calls, 130,400 rows written by this run
+360 calls, 131,400 rows written by this run
+370 calls, 132,400 rows written by this run
+380 calls, 133,400 rows written by this run
+390 calls, 134,400 rows written by this run
+400 calls, 135,400 rows written by this run
+410 calls, 136,400 rows written by this run
+== 10:27:23 node scripts/analytics.mjs --today
+wrote /srv/wfpl/results/cloud/2026-12-01/analytics-today-1027.json
+Workers requests         1,745 / 100,000  1.7%
+D1 rows read        18,003,927 / 5,000,000  360.1%
+D1 rows written        155,513 / 100,000  155.5%
+KV write                   296
+KV read                 27,828
+== DONE C 10:27:26
+== 10:27:36 slow checks: one KV read, list, write and one D1 read, write every 45 s for 15 min, to see when each used-up allowance starts refusing
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+"outcome": "app_error" "error": "KV get() limit exceeded for the day." "outcome": "app_error" "error": "KV list() limit exceeded for the day." "outcome": "app_error" "error": "KV put() limit exceeded for the day." "outcome": "http200" "outcome": "http200" 
+== 10:42:50 B0 idle 10 min, then memory 96-140 MB, 2 each, 3 s apart
+128 {"http200":2}
+140 {"http200":2}
+wrote results/cloud/2026-12-01/ladder-memory-20261201T105250Z-53fd6a.jsonl
+== 10:53:28 B1 idle 10 min, then 6 heavy requests 2 s apart
+2048 {"cf1102":4,"http200":2}
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T110328Z-e5e101.jsonl
+== 11:03:45 B2 time refill: drain, wait T, one heavy
+2048 {"http200":3}
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T110345Z-0f0466.jsonl
+== 11:03:59 after 10s
+2048 {"http200":1}
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T110359Z-3d5825.jsonl
+2048 {"http200":3}
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T110402Z-936612.jsonl
+== 11:05:06 after 60s
+2048 {"http200":1}
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T110506Z-df2de5.jsonl
+2048 {"http200":3}
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T110508Z-bdd300.jsonl
+== 11:10:12 after 300s
+2048 {"cf1102":1}
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T111012Z-d81141.jsonl
+== 11:10:15 B3 light-request refill: drain, then K light requests before each heavy
+2048 {"http200":3}
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T111015Z-edc929.jsonl
+== 11:10:19 K=10
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T111019Z-5449b5.jsonl
+2048 {"http200":1,"cf1102":2}
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T111033Z-bd2957.jsonl
+== 11:10:36 K=50
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T111037Z-0e7cb3.jsonl
+2048 {"cf1102":3}
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T111127Z-4c686a.jsonl
+== 11:11:31 K=200
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T111132Z-930ecf.jsonl
+== 11:14:37 B4 sustained PBKDF2 at 1 request per second
+== 11:16:37 pbkdf2 50000
+wrote results/cloud/2026-12-01/ladder-pbkdf2-20261201T111637Z-e8fed1.jsonl
+== 11:23:37 pbkdf2 100000
+wrote results/cloud/2026-12-01/ladder-pbkdf2-20261201T112337Z-19bfb5.jsonl
+== 11:28:38 B5 sustained pure-JS loop, 8 units, 1 per second
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T113038Z-fa3e27.jsonl
+== 11:36:01 DONE B
+== ALL DONE 11:36:01

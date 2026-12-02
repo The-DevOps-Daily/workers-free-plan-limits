@@ -1,0 +1,74 @@
+== 09:49:46 node scripts/probe-ladder.mjs --route cpu --param units --values 1,2,4,8,16,32,64,128,256,384,512,768,1024,1536,2048
+2 {"http200":10}
+4 {"http200":10}
+8 {"http200":10}
+16 {"http200":10}
+32 {"http200":10}
+64 {"http200":3,"cf1102":7}
+128 {"http200":2,"cf1102":8}
+256 {"cf1102":7,"http200":3}
+384 {"cf1102":10}
+512 {"cf1102":10}
+768 {"cf1102":10}
+1024 {"cf1102":10}
+1536 {"cf1102":9,"http200":1}
+2048 {"cf1102":10}
+wrote results/cloud/2026-12-01/ladder-cpu-20261201T094946Z-79d8af.jsonl
+== 09:50:44 node scripts/probe-ladder.mjs --route pbkdf2 --param iterations --values 10000,25000,50000,75000,100000
+10000 {"http200":10}
+25000 {"http200":10}
+50000 {"http200":10}
+75000 {"http200":10}
+100000 {"http200":10}
+wrote results/cloud/2026-12-01/ladder-pbkdf2-20261201T095044Z-419ce2.jsonl
+== 09:51:01 node scripts/probe-ladder.mjs --route unfurl --param kb --values 50,200,500,1000,2000,5000
+50 {"http200":10}
+200 {"http200":10}
+500 {"http200":10}
+1000 {"http200":10}
+2000 {"http200":10}
+5000 {"http200":10}
+wrote results/cloud/2026-12-01/ladder-unfurl-20261201T095101Z-839865.jsonl
+== 09:51:22 node scripts/probe-ladder.mjs --route memory --param mb --values 32,64,96,104,112,120,128,140,200 --reps 10
+32 {"http200":10}
+64 {"http200":4,"cf1102":6}
+96 {"cf1102":10}
+104 {"cf1102":10}
+112 {"cf1102":10}
+120 {"cf1102":10}
+128 {"cf1102":10}
+140 {"cf1102":10}
+200 {"cf1102":10}
+wrote results/cloud/2026-12-01/ladder-memory-20261201T095122Z-abeae3.jsonl
+== 09:51:54 node scripts/probe-ladder.mjs --route wait --param ms --values 100,2000 --reps 3
+100 {"http200":3}
+2000 {"http200":3}
+wrote results/cloud/2026-12-01/ladder-wait-20261201T095154Z-6eac0f.jsonl
+== 09:52:02 node scripts/probe-subrequests.mjs
+d1:51 {"completed":51,"error":null,"target_hits":0,"outcome":"http200"}
+d1batch:20 {"completed":20,"error":null,"target_hits":0,"outcome":"http200"}
+fetch:40,d1:20 {"completed":60,"error":null,"target_hits":40,"outcome":"http200"}
+d1:40,fetch:20 {"completed":60,"error":null,"target_hits":20,"outcome":"http200"}
+kv:999 {"completed":null,"error":null,"target_hits":0,"outcome":"cf1102"}
+kv:1000 {"completed":null,"error":null,"target_hits":0,"outcome":"cf1102"}
+kv:1001 {"completed":null,"error":null,"target_hits":0,"outcome":"cf1102"}
+kvbulk:60 {"completed":null,"error":null,"target_hits":0,"outcome":"cf1102"}
+cache:49 {"completed":null,"error":null,"target_hits":0,"outcome":"cf1102"}
+cache:50 {"completed":null,"error":null,"target_hits":0,"outcome":"cf1102"}
+cache:51 {"completed":null,"error":null,"target_hits":0,"outcome":"cf1102"}
+fetch:25@1 {"completed":null,"error":null,"target_hits":17,"outcome":"cf1102"}
+fetch:26@1 {"completed":null,"error":null,"target_hits":15,"outcome":"cf1102"}
+fetch:5@9 {"completed":null,"error":null,"target_hits":20,"outcome":"cf1102"}
+wrote results/cloud/2026-12-01/subrequests-20261201T095203Z-c73ad8.jsonl
+== 09:54:19 node scripts/probe-size.mjs --mib 1,16,32,63,65 --deploy
+{"mib":1,"dry":{"code":0,"total_upload":"1024.15 KiB","gzip":"771.44 KiB"},"deploy":{"code":0,"startup":null,"error":null}}
+{"mib":16,"dry":{"code":0,"total_upload":"16384.15 KiB","gzip":"12340.22 KiB"},"deploy":{"code":0,"startup":null,"error":null}}
+{"mib":32,"dry":{"code":0,"total_upload":"32768.15 KiB","gzip":"24680.25 KiB"},"deploy":{"code":1,"startup":null,"error":"10021"}}
+{"mib":63,"dry":{"code":0,"total_upload":"64512.15 KiB","gzip":"48589.01 KiB"},"deploy":{"code":1,"startup":null,"error":"10021"}}
+{"mib":65,"dry":{"code":0,"total_upload":"66560.15 KiB","gzip":"50131.47 KiB"},"deploy":{"code":1,"startup":null,"error":"10027"}}
+wrote results/cloud/2026-12-01/size-20261201T095419Z-f5fedc.jsonl
+== 09:56:47 node scripts/probe-cron.mjs --counts 4,5 --deploy
+{"probe_worker_crons":4,"account_total":5,"code":0,"error_code":null}
+{"probe_worker_crons":5,"account_total":6,"code":1,"error_code":"10072"}
+wrote results/cloud/2026-12-01/cron-20261201T095647Z-d4afcc.jsonl
+== DONE A 09:57:14
